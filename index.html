@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>AI Agent 赛道日报 2026-11-29</title>
+<title>AI Agent 赛道日报 2026-11-30</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root {
@@ -95,41 +95,29 @@
   <header>
     <h1>AI Agent 赛道日报</h1>
     <div class="meta">
-      <span>2026-11-29</span>
-      <span class="count-major">重大信号 × 1</span>
-      <span class="count-minor">常规更新 × 0</span>
+      <span>2026-11-30</span>
+      <span class="count-major">重大信号 × 0</span>
+      <span class="count-minor">常规更新 × 1</span>
     </div>
   </header>
 
   <section class="signals">
     <h2>Signals</h2>
-    <div class="signal pill-major"><span class="vendor">OpenClaw</span><span class="title">OpenClaw 发布稳定版 2026.11.12，接入 GPT-6.1 Terra</span><div class="summary">稳定线由 2026.11.10 升至 2026.11.12，新增 GPT-6.1 Terra 走 OpenAI 原生路由，并修复 Agent 并行回复、Codex 跨轮复用、Tailscale 下 Gateway 更新健康检查、updater 交接状态存储、定时任务误报成功等自动化闭环问题；Git 更新增加旧数据库捕获与不完整备份拒绝，12.1 beta 线已到 beta.2。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div>
+    <div class="signal pill-minor"><span class="vendor">Open Source / OpenClaw</span><span class="title">OpenClaw 发布 2026.12.1-beta.2 预发布版</span><div class="summary">该预发布版强化邮件触发器安全性，要求已认证发件邮箱与白名单地址匹配；修复超长工具结果被截断、长会话压缩后上下文丢失等问题，并使既有自动化命令审批在升级后继续有效。属稳定增量，非重大版本。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div>
   </section>
 
   <main class="report">
-    <h1>AI Agent 赛道日报 2026-11-29</h1>
+    <h1>AI Agent 赛道日报 2026-11-30</h1>
 <h2>摘要</h2>
-<p>OpenClaw 在 11-29 发布稳定版 2026.11.12，主线是自动化与网关更新的可靠性收口，同时把 GPT-6.1 Terra 接入 OpenAI 原生路由；12.1 beta 线已推进到 beta.2。腾讯云开发者社区出现一篇 WorkBuddy 与 CodeBuddy 的选型实测，给出轻量模型可降低 30%~50% 积分消耗的用法结论。其余厂商官方源当日无新增。</p>
+<p>过去 24 小时的可读增量集中在开源 Agent 运行时：OpenClaw 推出 2026.12.1-beta.2 预发布版，围绕邮件触发器发件人鉴权、超长工具结果恢复与长会话压缩做稳定性修复，并补齐 2026.11.12 稳定版的 macOS arm64 安装包。其余厂商今日无新版本、新公告或价格变化。</p>
 <h2>重大信号</h2>
 <ul>
-<li>[OpenClaw] 稳定版 2026.11.12 发布：新增 GPT-6.1 Terra 原生路由支持，并集中修复多任务并行回复、Codex 跨轮复用、Gateway 更新重启、定时任务误报成功等自动化闭环问题，属版本级更新 — https://github.com/openclaw/openclaw/releases</li>
+<li>今日无重大信号：未出现新产品发布、重大版本更新、价格策略调整或官方公告级横评。</li>
 </ul>
-<h2>OpenClaw</h2>
+<h2>OpenClaw（开源）</h2>
 <ul>
-<li>稳定版 2026.11.12（发布于 11-29，仓库标记 Latest，替换 2026.11.10 稳定线）</li>
-<li>多任务并行：Agent 工作中追加消息后，先前请求仍能在第二轮回复结束后拿到结果（#206412）；被复用的 Codex worker 跨轮回复不再被上一轮的迟到通知误终结（#206014、#206080）</li>
-<li>加密消息通道：Matrix 在 Gateway 重启后可正常发出首条加密消息，WhatsApp 在附件无法解密时不再中断运行（#206491、#206815）</li>
-<li>更新与运维链路：Gateway 经 Tailscale Serve 或 Funnel 暴露时更新健康检查可用（#205443）；updater 先交接状态存储再触发 Gateway 激活，避免重启卡在 updater 自身锁上（#204868）</li>
-<li>Git 更新防护：9.37 升级可捕获旧数据库，对不完整的备份提交直接拒绝而非当作可恢复备份（#205945、#206200）；Doctor 可在遗留 Gateway 崩溃后继续完成 Linux 升级（#206530、#207084）</li>
-<li>自动化语义修正：定时任务在模型只打印出所需工具调用而未实际执行时，不再上报成功（#206441）</li>
-<li>模型与安装：新增 GPT-6.1 Terra 支持，走 OpenAI 原生路由（#207047）；Git 安装可通过官方 updater 切回 npm 包（#204835）</li>
-<li>安全边界收紧：IMAP 已认证 From 邮箱需匹配发件人白名单、助手媒体 URL 施加凭据限额、特殊用途 IPv6 目标统一拒绝、显式限定范围的设备配对不越出会话作用域</li>
-<li>版本线动态：tag 列表中已出现 2026.12.1-beta.2，beta 线继续快进</li>
-</ul>
-<h2>腾讯 WorkBuddy</h2>
-<ul>
-<li>官方 Changelog 无新增，最新仍为 5.12.1（11-27，灰度中）</li>
-<li>腾讯云开发者社区 11-29 新增选型实测文章：作者从 CodeBuddy 转向 WorkBuddy，认为其在文案撰写、数据整理与可视化参考等非编码场景已够用；建议在对话框顶部切换混元或 GLM-5.1 等轻量模型，实测同等生成质量下积分消耗可降低 30%~50%，并强调在免费额度内即可完成任务 — https://cloud.tencent.com/developer/search/article?q=WorkBuddy</li>
+<li>预发布 v2026.12.1-beta.2（11-29 18:58 UTC）要点：邮件触发器要求已认证的发件邮箱与白名单地址匹配；超长工具结果不再在对话记录中被截断丢失，改为恢复尾部内容；长会话在 provider 侧压缩后仍可稳定紧凑化，且无需把完整历史加载进 Gateway 内存；既有自动化命令审批在升级后继续有效；跨 provider 拦截失控的工具参数与重复模型输出。https://github.com/openclaw/openclaw/releases</li>
+<li>稳定版 2026.11.12 的 macOS arm64 产物（dmg / zip / dSYM）于 11-30 04:53 UTC 补齐发布，此前 11-29 05:53 UTC 已发布 latest.json、AppImage 与 deb 包，属于发布链路补全而非功能变更。https://github.com/openclaw/openclaw/releases</li>
 </ul>
   </main>
 
