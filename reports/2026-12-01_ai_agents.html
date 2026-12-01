@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>AI Agent 赛道日报 2026-12-01</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #0e1116;
+    --card: #161b22;
+    --card-hover: #1c2230;
+    --border: #2a313c;
+    --text: #e6edf3;
+    --text-muted: #8b949e;
+    --accent: #6aa3d4;
+    --accent-strong: #4a86c0;
+    --major: #d97757;
+    --minor: #6e7681;
+    --link: #79b8ff;
+    --shadow: 0 1px 3px rgba(0,0,0,0.4);
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei",
+                 "Segoe UI", Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 0;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 880px; margin: 0 auto; padding: 48px 24px 80px; }
+  header { margin-bottom: 40px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+  header h1 { font-size: 28px; font-weight: 600; margin: 0 0 8px; letter-spacing: -0.01em; }
+  header .meta { color: var(--text-muted); font-size: 14px; }
+  header .meta span + span { margin-left: 16px; }
+  .count-major { color: var(--major); font-weight: 600; }
+  .count-minor { color: var(--minor); }
+
+  section.signals { margin-bottom: 48px; }
+  section.signals h2 { font-size: 18px; font-weight: 600; margin: 0 0 16px; color: var(--text-muted);
+                       text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; }
+  .signal {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left-width: 3px;
+    border-radius: 6px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+    box-shadow: var(--shadow);
+    transition: background 0.15s;
+  }
+  .signal:hover { background: var(--card-hover); }
+  .signal.pill-major { border-left-color: var(--major); }
+  .signal.pill-minor { border-left-color: var(--minor); }
+  .signal .vendor {
+    display: inline-block; font-size: 11px; padding: 2px 8px;
+    border-radius: 3px; background: rgba(106,163,212,0.12); color: var(--accent);
+    margin-right: 10px; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600;
+  }
+  .signal .title { font-weight: 600; color: var(--text); }
+  .signal .summary { color: var(--text-muted); font-size: 14px; margin-top: 6px; line-height: 1.55; }
+  .signal .src { font-size: 12px; color: var(--accent); text-decoration: none; margin-top: 8px; display: inline-block; }
+  .signal .src:hover { color: var(--accent-strong); text-decoration: underline; }
+
+  main.report { background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+                padding: 32px 36px; box-shadow: var(--shadow); }
+  main.report h1 { display: none; }
+  main.report h2 { font-size: 20px; font-weight: 600; margin: 32px 0 16px;
+                   padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  main.report h2:first-child { margin-top: 0; }
+  main.report h3 { font-size: 16px; font-weight: 600; margin: 24px 0 12px; color: var(--accent); }
+  main.report p { margin: 12px 0; }
+  main.report ul, main.report ol { padding-left: 24px; }
+  main.report li { margin: 6px 0; }
+  main.report a { color: var(--link); text-decoration: none; }
+  main.report a:hover { text-decoration: underline; }
+  main.report code { background: rgba(106,163,212,0.1); padding: 2px 6px;
+                     border-radius: 3px; font-size: 0.92em; }
+  main.report blockquote { border-left: 3px solid var(--accent); padding-left: 16px;
+                           color: var(--text-muted); margin: 16px 0; }
+  main.report table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  main.report th, main.report td { padding: 10px 12px; border: 1px solid var(--border);
+                                    text-align: left; }
+  main.report th { background: rgba(106,163,212,0.08); font-weight: 600; }
+
+  footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
+           color: var(--text-muted); font-size: 12px; text-align: center; }
+  footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>AI Agent 赛道日报</h1>
+    <div class="meta">
+      <span>2026-12-01</span>
+      <span class="count-major">重大信号 × 0</span>
+      <span class="count-minor">常规更新 × 2</span>
+    </div>
+  </header>
+
+  <section class="signals">
+    <h2>Signals</h2>
+    <div class="signal pill-minor"><span class="vendor">Tencent</span><span class="title">WorkBuddy 灰度 5.12.2，集中修复白屏、内存与消息发送异常</span><div class="summary">5.12.2 于 11-30 起灰度并在 12-01 更新页面，为纯稳定性修复版本：修复 Windows 升级后持续白屏、长时内存占用过高卡顿、长上下文多图消息发送报错与续聊失败、网络异常导致模型丢失等；企业协作侧修复助理上下文截断设置不生效、企微机器人会话记录不同步等。无新功能，稳定线仍为 5.11.3。</div><a class="src" href="https://www.codebuddy.cn/docs/workbuddy/Changelog">来源 →</a></div><div class="signal pill-minor"><span class="vendor">OpenClaw</span><span class="title">OpenClaw 发布 2026.12.1-beta.3</span><div class="summary">beta.3 于 11-30 发布，重点为网关崩溃安全模式下保持 webhook 投递、fork 会话与父会话隔离、插件权限同意记录跨宿主 API 变更保留、消息投递去重与通道拒收反馈，以及自动化活跃时段与重叠运行逻辑修复；标签列表另出现稳定版 2026.11.13。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div>
+  </section>
+
+  <main class="report">
+    <h1>AI Agent 赛道日报 2026-12-01</h1>
+<h2>摘要</h2>
+<p>腾讯 WorkBuddy 灰度推送 5.12.2，围绕 Windows 升级白屏、长时内存膨胀与长上下文消息异常做稳定性修复；OpenClaw 发布 2026.12.1-beta.3，重点加固网关崩溃恢复、会话隔离与插件权限，稳定线出现 2026.11.13 新标签。今日两条动态均为修复型增量，无新产品或价格变动。</p>
+<h2>重大信号</h2>
+<ul>
+<li>今日无 major 级信号，两条更新均为修复型增量。</li>
+</ul>
+<h2>腾讯 WorkBuddy</h2>
+<ul>
+<li>5.12.2 进入灰度（页面分别标注 2026-11-30 与 2026-12-01 两次更新），为纯修复版本，未引入新功能：修复 Windows 升级后偶发界面持续白屏、长时间使用后内存占用过高导致持续卡顿。</li>
+<li>发送链路：修复单条消息发送多张图片或上下文较长时提示服务异常或请求参数无效，单张图片失败后可单独重试；修复上一轮任务结束后续聊偶发报错、会话历史异常记录导致发送失败或界面停留在思考中。</li>
+<li>模型与网络：修复网络异常导致可选模型丢失、临时回退模型覆盖原选模型、发送提示请求参数无效等问题。</li>
+<li>桌面端场景：修复 Windows 映射网络盘或共享目录下新建会话失败、系统临时目录受限时无法发起对话、本地工具子进程异常退出后未清理导致资源占用。</li>
+<li>企业协作：修复助理自动截断上下文时间设置不生效、企微合作机器人会话记录不同步、工作空间发布网页应用误关联小程序目标、MCP 应用嵌套预览加载失败及界面语言切换不同步等问题。</li>
+<li>稳定线仍为 5.11.3，5.12.x 系列继续灰度。</li>
+<li>来源：https://www.codebuddy.cn/docs/workbuddy/Changelog</li>
+</ul>
+<h2>OpenClaw</h2>
+<ul>
+<li>2026.12.1-beta.3 发布（11-30 21:45）：网关恢复能力增强，崩溃循环安全模式暂停通道期间仍保持 webhook 投递可用。</li>
+<li>会话隔离：Claude fork 及其压缩内容与父会话分离，恢复提示不再写入聊天历史，新建 fork 会话保留首条用户消息。</li>
+<li>插件权限：宿主 API 变更时保留既有授权同意，改为应用生效的激活策略，Doctor 修复安装记录后刷新插件注册表。</li>
+<li>消息投递：记录已确认发送与跨会话审批提示，插件发送只记录一次，仅抑制完全重复的最终回复，通道拒绝回复时明确告知 Agent。</li>
+<li>自动化与定时任务：手动运行被跳过时即时上报、条件超时后仍遵守活跃时段、编辑期间保持已启动任务运行、允许周期性任务重叠，升级或重启后保留触发器等状态。</li>
+<li>运行时与会话：可恢复的设置与工具失败后继续执行，只读 Code Mode 完成后允许回退模型，取消时停止回退；网关重启后写入仍可用、删除的 agent 存储保持删除状态。</li>
+<li>标签列表新增稳定版 2026.11.13（此前已知稳定版为 2026.11.12），本次抓取片段未展开其发布说明。</li>
+<li>来源：https://github.com/openclaw/openclaw/releases</li>
+</ul>
+  </main>
+
+  <footer>
+    自动生成 · <a href="https://github.com/cherielilili/workbuddy-tracker">github.com/cherielilili/workbuddy-tracker</a>
+  </footer>
+</div>
+</body>
+</html>

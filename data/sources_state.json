@@ -1,39 +1,39 @@
 {
   "workbuddy_changelog": {
-    "last_seen_summary": "最新仍为 5.12.1（11-27 灰度中），发现入口插件引导、授权弹窗优化与十余项修复；5.12.0 灰度中，稳定线 5.11.3",
-    "fetched_at": "2026-11-30T05:30:00Z"
+    "last_seen_summary": "最新为 5.12.2（11-30 起灰度，12-01 页面更新），纯稳定性修复：Windows 升级白屏、内存膨胀、多图与长上下文消息异常；稳定线 5.11.3",
+    "fetched_at": "2026-12-01T04:20:00Z"
   },
   "tencent_cloud_workbuddy": {
-    "last_seen_summary": "社区最新为 11-29 积分获取攻略与 WorkBuddy 对 CodeBuddy 选型实测，实测切混元或 GLM-5.1 可省 30%~50% 积分；11-28 Claw 微信端实操仍在列",
-    "fetched_at": "2026-11-30T05:30:00Z"
+    "last_seen_summary": "社区最新仍为 11-29 积分获取攻略与 WorkBuddy 对 CodeBuddy 选型实测，实测切换混元或 GLM-5.1 可省 30%~50% 积分；11-28 Claw 微信端实操仍在列",
+    "fetched_at": "2026-12-01T04:20:00Z"
   },
   "manus_blog": {
     "last_seen_summary": "最新仍为 11-16 成为 Godot 基金会白金赞助商，此前 11-06 数据 Agent 复盘，无新博文",
-    "fetched_at": "2026-11-30T05:30:00Z"
+    "fetched_at": "2026-12-01T04:20:00Z"
   },
   "coze_studio_releases": {
     "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi 与会话隔离，无新版本",
-    "fetched_at": "2026-11-30T05:30:00Z"
+    "fetched_at": "2026-12-01T04:20:00Z"
   },
   "qwenpaw_releases": {
     "last_seen_summary": "最新为 v2.3.1-beta.1（11-23）MCP 与本地模型管理插件化、写操作需审批；稳定版 v2.3.0.post1",
-    "fetched_at": "2026-11-30T05:30:00Z"
+    "fetched_at": "2026-12-01T04:20:00Z"
   },
   "openclaw_releases": {
-    "last_seen_summary": "稳定版 2026.11.12（11-29）与 beta 2026.12.1-beta.2（11-29）；beta.2 强化邮件触发器发件人白名单、超长工具结果恢复与长会话压缩；macOS arm64 产物 11-30 补齐",
-    "fetched_at": "2026-11-30T05:30:00Z"
+    "last_seen_summary": "beta.3（11-30）加固网关崩溃恢复、会话隔离与插件权限，自动化与投递多项修复；标签出现稳定版 2026.11.13，稳定线此前为 2026.11.12",
+    "fetched_at": "2026-12-01T04:20:00Z"
   },
   "53ai_openclaw": {
     "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文，此前 11-03 OpenClaw 到 Super Agent 演进长文",
-    "fetched_at": "2026-11-30T05:30:00Z"
+    "fetched_at": "2026-12-01T04:20:00Z"
   },
   "stanford_hai_events": {
     "last_seen_summary": "已列 11-30 Socher、12-02 NVIDIA 与 Guibas 研讨、12-09 创作者、12-14 神经计算及 2027 两场会议，无新增",
-    "fetched_at": "2026-11-30T05:30:00Z"
+    "fetched_at": "2026-12-01T04:20:00Z"
   },
   "stanford_hai_news": {
     "last_seen_summary": "最新仍为 11-20 ICU 谵妄视频监测、11-19 州法院生成式 AI 检测、11-18 秋季会议综述，无新增",
-    "fetched_at": "2026-11-30T05:30:00Z"
+    "fetched_at": "2026-12-01T04:20:00Z"
   },
   "workbuddy_official": {
     "last_seen_summary": "最新仍为 5.9.3（10-27）迁移分类选择与100GB上限、Windows升级与sandbox修复；无更新版本",

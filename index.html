@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>AI Agent 赛道日报 2026-11-30</title>
+<title>AI Agent 赛道日报 2026-12-01</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root {
@@ -95,29 +95,45 @@
   <header>
     <h1>AI Agent 赛道日报</h1>
     <div class="meta">
-      <span>2026-11-30</span>
+      <span>2026-12-01</span>
       <span class="count-major">重大信号 × 0</span>
-      <span class="count-minor">常规更新 × 1</span>
+      <span class="count-minor">常规更新 × 2</span>
     </div>
   </header>
 
   <section class="signals">
     <h2>Signals</h2>
-    <div class="signal pill-minor"><span class="vendor">Open Source / OpenClaw</span><span class="title">OpenClaw 发布 2026.12.1-beta.2 预发布版</span><div class="summary">该预发布版强化邮件触发器安全性，要求已认证发件邮箱与白名单地址匹配；修复超长工具结果被截断、长会话压缩后上下文丢失等问题，并使既有自动化命令审批在升级后继续有效。属稳定增量，非重大版本。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div>
+    <div class="signal pill-minor"><span class="vendor">Tencent</span><span class="title">WorkBuddy 灰度 5.12.2，集中修复白屏、内存与消息发送异常</span><div class="summary">5.12.2 于 11-30 起灰度并在 12-01 更新页面，为纯稳定性修复版本：修复 Windows 升级后持续白屏、长时内存占用过高卡顿、长上下文多图消息发送报错与续聊失败、网络异常导致模型丢失等；企业协作侧修复助理上下文截断设置不生效、企微机器人会话记录不同步等。无新功能，稳定线仍为 5.11.3。</div><a class="src" href="https://www.codebuddy.cn/docs/workbuddy/Changelog">来源 →</a></div><div class="signal pill-minor"><span class="vendor">OpenClaw</span><span class="title">OpenClaw 发布 2026.12.1-beta.3</span><div class="summary">beta.3 于 11-30 发布，重点为网关崩溃安全模式下保持 webhook 投递、fork 会话与父会话隔离、插件权限同意记录跨宿主 API 变更保留、消息投递去重与通道拒收反馈，以及自动化活跃时段与重叠运行逻辑修复；标签列表另出现稳定版 2026.11.13。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div>
   </section>
 
   <main class="report">
-    <h1>AI Agent 赛道日报 2026-11-30</h1>
+    <h1>AI Agent 赛道日报 2026-12-01</h1>
 <h2>摘要</h2>
-<p>过去 24 小时的可读增量集中在开源 Agent 运行时：OpenClaw 推出 2026.12.1-beta.2 预发布版，围绕邮件触发器发件人鉴权、超长工具结果恢复与长会话压缩做稳定性修复，并补齐 2026.11.12 稳定版的 macOS arm64 安装包。其余厂商今日无新版本、新公告或价格变化。</p>
+<p>腾讯 WorkBuddy 灰度推送 5.12.2，围绕 Windows 升级白屏、长时内存膨胀与长上下文消息异常做稳定性修复；OpenClaw 发布 2026.12.1-beta.3，重点加固网关崩溃恢复、会话隔离与插件权限，稳定线出现 2026.11.13 新标签。今日两条动态均为修复型增量，无新产品或价格变动。</p>
 <h2>重大信号</h2>
 <ul>
-<li>今日无重大信号：未出现新产品发布、重大版本更新、价格策略调整或官方公告级横评。</li>
+<li>今日无 major 级信号，两条更新均为修复型增量。</li>
 </ul>
-<h2>OpenClaw（开源）</h2>
+<h2>腾讯 WorkBuddy</h2>
 <ul>
-<li>预发布 v2026.12.1-beta.2（11-29 18:58 UTC）要点：邮件触发器要求已认证的发件邮箱与白名单地址匹配；超长工具结果不再在对话记录中被截断丢失，改为恢复尾部内容；长会话在 provider 侧压缩后仍可稳定紧凑化，且无需把完整历史加载进 Gateway 内存；既有自动化命令审批在升级后继续有效；跨 provider 拦截失控的工具参数与重复模型输出。https://github.com/openclaw/openclaw/releases</li>
-<li>稳定版 2026.11.12 的 macOS arm64 产物（dmg / zip / dSYM）于 11-30 04:53 UTC 补齐发布，此前 11-29 05:53 UTC 已发布 latest.json、AppImage 与 deb 包，属于发布链路补全而非功能变更。https://github.com/openclaw/openclaw/releases</li>
+<li>5.12.2 进入灰度（页面分别标注 2026-11-30 与 2026-12-01 两次更新），为纯修复版本，未引入新功能：修复 Windows 升级后偶发界面持续白屏、长时间使用后内存占用过高导致持续卡顿。</li>
+<li>发送链路：修复单条消息发送多张图片或上下文较长时提示服务异常或请求参数无效，单张图片失败后可单独重试；修复上一轮任务结束后续聊偶发报错、会话历史异常记录导致发送失败或界面停留在思考中。</li>
+<li>模型与网络：修复网络异常导致可选模型丢失、临时回退模型覆盖原选模型、发送提示请求参数无效等问题。</li>
+<li>桌面端场景：修复 Windows 映射网络盘或共享目录下新建会话失败、系统临时目录受限时无法发起对话、本地工具子进程异常退出后未清理导致资源占用。</li>
+<li>企业协作：修复助理自动截断上下文时间设置不生效、企微合作机器人会话记录不同步、工作空间发布网页应用误关联小程序目标、MCP 应用嵌套预览加载失败及界面语言切换不同步等问题。</li>
+<li>稳定线仍为 5.11.3，5.12.x 系列继续灰度。</li>
+<li>来源：https://www.codebuddy.cn/docs/workbuddy/Changelog</li>
+</ul>
+<h2>OpenClaw</h2>
+<ul>
+<li>2026.12.1-beta.3 发布（11-30 21:45）：网关恢复能力增强，崩溃循环安全模式暂停通道期间仍保持 webhook 投递可用。</li>
+<li>会话隔离：Claude fork 及其压缩内容与父会话分离，恢复提示不再写入聊天历史，新建 fork 会话保留首条用户消息。</li>
+<li>插件权限：宿主 API 变更时保留既有授权同意，改为应用生效的激活策略，Doctor 修复安装记录后刷新插件注册表。</li>
+<li>消息投递：记录已确认发送与跨会话审批提示，插件发送只记录一次，仅抑制完全重复的最终回复，通道拒绝回复时明确告知 Agent。</li>
+<li>自动化与定时任务：手动运行被跳过时即时上报、条件超时后仍遵守活跃时段、编辑期间保持已启动任务运行、允许周期性任务重叠，升级或重启后保留触发器等状态。</li>
+<li>运行时与会话：可恢复的设置与工具失败后继续执行，只读 Code Mode 完成后允许回退模型，取消时停止回退；网关重启后写入仍可用、删除的 agent 存储保持删除状态。</li>
+<li>标签列表新增稳定版 2026.11.13（此前已知稳定版为 2026.11.12），本次抓取片段未展开其发布说明。</li>
+<li>来源：https://github.com/openclaw/openclaw/releases</li>
 </ul>
   </main>
 
