@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>AI Agent 赛道日报 2026-12-02</title>
+<title>AI Agent 赛道日报 2026-12-03</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root {
@@ -95,7 +95,7 @@
   <header>
     <h1>AI Agent 赛道日报</h1>
     <div class="meta">
-      <span>2026-12-02</span>
+      <span>2026-12-03</span>
       <span class="count-major">重大信号 × 1</span>
       <span class="count-minor">常规更新 × 0</span>
     </div>
@@ -103,23 +103,28 @@
 
   <section class="signals">
     <h2>Signals</h2>
-    <div class="signal pill-major"><span class="vendor">OpenClaw</span><span class="title">OpenClaw 稳定版 v2026.12.1 正式发布</span><div class="summary">2026-12-02 发布稳定版 2026.12.1，历经 beta.1 至 beta.4 灰度后转正，聚合 3,466 次提交、3,184 个 PR、180 位贡献者；同步完成 npm 主包、插件包与 ClawHub registry 发布，并提供 AppImage、deb、arm64 dmg 等多平台产物。上一稳定版为 2026.11.13。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div>
+    <div class="signal pill-major"><span class="vendor">Alibaba</span><span class="title">QwenPaw 发布 v2.3.1-beta.2 预发布版</span><div class="summary">12-03 发布 v2.3.1-beta.2，插件 SDK 1.2 扩展 API 与生命周期管理、插件支持 CLI 命令与扩展点、Tauri 构建新增 Linux deb/AppImage、追加式会话存储与分页历史及原生 Turn 分支、Office 技能同步 Anthropic 2026 年 7 月更新；同时修复 Windows SQLite 路径 500、备份恢复锁竞争、子进程残留等长尾问题。稳定线仍为 v2.3.0.post1。</div><a class="src" href="https://github.com/agentscope-ai/QwenPaw/releases">来源 →</a></div>
   </section>
 
   <main class="report">
-    <h1>AI Agent 赛道日报 2026-12-02</h1>
+    <h1>AI Agent 赛道日报 2026-12-03</h1>
 <h2>摘要</h2>
-<p>今日赛道主要变动集中在开源侧：OpenClaw 于 12 月 2 日发布稳定版 v2026.12.1，整合 3,466 次提交、3,184 个 PR 与 180 位贡献者，并同步完成 npm 与 ClawHub 分发。国内厂商方面工作流 Agent 产品线维持上一版本节奏，未见新版本或官方公告。Stanford HAI 新闻与活动日历亦无新增条目。</p>
+<p>今日可观测增量集中在阿里开源 Agent 项目 QwenPaw：v2.3.1-beta.2 预发布上线，主要变化为插件 SDK 1.2 能力扩展、桌面端新增 Linux deb 与 AppImage 打包、会话存储改为追加式并支持分页历史与 Turn 分支。其余厂商官网、开发者社区与代码仓库均无新版本或新公告，赛道处于版本间歇期。</p>
 <h2>重大信号</h2>
 <ul>
-<li>[OpenClaw] 稳定版 v2026.12.1 正式发布（2026-12-02）：历经 2026.12.1-beta.1 至 beta.4 灰度后转正，上一稳定版为 2026.11.13。发布说明显示本次聚合 3,466 次提交、3,184 个 PR、180 位贡献者，覆盖网关、插件、渠道投递与桌面端多模块；同时产出 npm 包 openclaw@2026.12.1、插件包发布流水线与 ClawHub 注册表更新，并提供 AppImage、deb、arm64 dmg 等多平台产物。来源：https://github.com/openclaw/openclaw/releases</li>
+<li><strong>[Alibaba] QwenPaw 发布 v2.3.1-beta.2 预发布版</strong>（12-03 08:23 UTC）：距 beta.1（11-23）仅十日，本次为规模化修复与能力补强版本，含插件 SDK 1.2 API 与生命周期管理扩展、插件 CLI 命令与扩展点、桌面端 Tauri 构建新增 Linux deb/AppImage、追加式会话存储与原生 Turn 分支、Office 技能同步 Anthropic 2026 年 7 月更新，并集中修复 Windows 下 SQLite 路径、备份恢复锁竞争、崩溃后子进程残留等长尾问题。<a href="https://github.com/agentscope-ai/QwenPaw/releases">来源</a></li>
 </ul>
-<h2>OpenClaw</h2>
+<h2>阿里 QwenPaw</h2>
 <ul>
-<li>稳定版 v2026.12.1 于 12-02 05:55（UTC）发布并标记 Latest，版本线由 2026.11.13 跃升至 12 月首个稳定版（https://github.com/openclaw/openclaw/releases）</li>
-<li>发布资产完整：latest.json、linux.json、依赖证据与发布后校验证据包，桌面端提供 amd64 AppImage（480MB）、amd64 deb（407MB）、arm64 dmg（241MB）与 arm64 zip；Android APK 本次跳过，官方说明 Android 发布独立于 Gateway 版本线（https://github.com/openclaw/openclaw/releases）</li>
-<li>分发链路分离：npm 主包、插件 npm publish 与 ClawHub registry 为独立发布流程，官方提示以 release publish 运行摘要为准（https://github.com/openclaw/openclaw/releases）</li>
-<li>节奏观察：12 月稳定版建立在 beta.1 → beta.4 的连续灰度之上，与 11 月稳定版仅间隔约三周，仍维持高频稳定发版策略（https://github.com/openclaw/openclaw/releases）</li>
+<li>版本节奏：v2.3.1-beta.2（Pre-release，12-03 发布），稳定线仍为 v2.3.0.post1，beta.1 至 beta.2 之间合并约 40 余项变更，25 名以上贡献者参与。<a href="https://github.com/agentscope-ai/QwenPaw/releases">来源</a></li>
+<li>插件与开发者体系：插件 SDK 1.2 扩展 API、生命周期管理与开发者工具链（#8764）；插件支持 CLI 命令与扩展点（#8554）；修复插件 RPC 未捕获异常、Windows 路径前缀存储迁移、离线预检环境锁释放。</li>
+<li>会话与上下文：新增追加式会话存储、分页历史与原生 Turn 分支（#8532）；同步修复聊天历史分页与滚动稳定性、steer 消息附件预览、控制台宽表格与代码块横向滚动。</li>
+<li>桌面端与部署：Tauri 构建新增 Linux deb 与 AppImage 打包（#8444）；Docker 镜像补入内置 MCP 前端资源；控制台修复终端 dock 隐藏时挤压聊天区的问题。</li>
+<li>渠道与集成：Telegram 按 forum topic 隔离 Agent 会话（#8857）；飞书表格卡片保留代码围栏、extract_json_key 增加非对象 JSON 防护；Discord 在消息长度限制内保留代码块；本地 QwenPaw 可通过共享 Platform Web App 访问。</li>
+<li>技能体系：Office 技能同步 Anthropic 2026 年 7 月更新（#8479）；技能池卡片与内置更新状态优化，e2e 覆盖技能池自动同步菜单。</li>
+<li>模型与用量计量：Anthropic 缓存 token 计入实时上下文计量（#8060）；4xx 配额错误允许 fallback（#8788）；cron 与 heartbeat 的 token 用量持久化到 turn 记录（#8707）；按声明使用 Responses 的 thinking-off 控制。</li>
+<li>稳定性与崩溃治理：修复 Windows 下 verbatim 路径导致的 SQLite URI 500、备份恢复期间 Agent 启动锁竞争、llama-server 崩溃后残留进程、Windows 会话握手挂起等；creator 侧发布 2.0.7 与 2.0.8（评审恢复、媒体修复、模型规划连续性）。</li>
+<li>CLI 变动：移除废弃的 mission 命令，自动 daemon 健康检查改用 GET 请求。<a href="https://github.com/agentscope-ai/QwenPaw/releases">来源</a></li>
 </ul>
   </main>
 
