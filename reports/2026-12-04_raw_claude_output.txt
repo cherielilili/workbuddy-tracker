@@ -1,0 +1,40 @@
+{
+  "report_md": "# AI Agent 赛道日报 2026-12-04\n\n## 摘要\n腾讯 WorkBuddy 发布 5.12.3，集中修复升级、启动与数据迁移链路上的阻断性问题；开源 OpenClaw 推出 2026.12.2 稳定版，延续高频小步迭代节奏。Stanford HAI 活动日历新挂出两场讲座，分别聚焦 AI 时代的组织扁平化与 AI 对创意生产的影响。其余厂商官网与社区今日静默。\n\n## 重大信号\n- [腾讯 WorkBuddy] 5.12.3 正式发布（2026-12-04）：修复升级后首次点击桌面快捷方式反复弹出《无法安全启动》、macOS 更新重启后仍停留旧版本、未安装在应用程序目录导致升级失败、数据目录迁移至其他磁盘或 iCloud 后资料库报网络异常、离线或网络异常时发送消息提示《请求参数无效》等 13 项缺陷，同时修复单条消息多图或长内容导致任务提前结束、产物卡片首轮不显示、MCP 应用带文件链接消息失败、命令确认弹窗不展示待执行命令等问题。[来源](https://www.codebuddy.cn/docs/workbuddy/Changelog)\n- [OpenClaw] 2026.12.2 稳定版发布（12-03）：108 commits、65 PR、38 contributors，同步产出 npm 包与 Linux AppImage/deb、macOS arm64 dmg 等 23 项资产，并附带 release evidence、npm preflight 与完整 CI 校验报告；Android APK 按规则独立于 Gateway 发布。[来源](https://github.com/openclaw/openclaw/releases)\n- [Stanford HAI] 新增 12-09 免费网络研讨会《Flattening Your Organization: How to Minimize the Mess》，由斯坦福教授 Bob Sutton 与 Glean Work AI Institute 负责人 Rebecca Hinds 主讲，基于对多家企业领导者的调研分享组织扁平化的常见陷阱与规避方法；另新增 12-14 讲座《AI and the Production of Ideas》（Annie Liang），讨论研究者对 AI 的依赖程度如何影响创意产出成本、质量上限与创意相关性。[来源](https://hai.stanford.edu/events)\n\n## 腾讯 WorkBuddy\n- Changelog 顶部新增 5.12.3（2026-12-04），全部为修复项，覆盖三类问题：安装与升级链路（快捷方式无法安全启动、macOS 重启后版本未更新、非应用程序目录升级失败）、数据与网络（资料库迁移后网络异常、离线发送请求参数无效、历史会话服务出错并中断）、会话与插件（多图/长文本任务提前结束、失败原因被误显示为用户已取消、产物卡片首轮不显示、插件与 MCP 调用失败、命令确认弹窗不显示待执行命令、切换权限模式后下一轮无法继续）。\n- 5.12.2 仍标注灰度中，稳定线维持在 5.12.2 之前一档；5.12.0 引入的插件市场、资料库皮肤与冷归档任务查询继续在灰度范围内推进。\n\n## OpenClaw\n- 新增稳定版 2026.12.2：提交与贡献者规模较 2026.12.1（3466 commits / 3184 PR / 180 contributors）明显收窄，属于大版本后的收敛式稳定发布。\n- 资产发布时间戳集中在 12-03 20:36 至 12-04 01:12（UTC），macOS arm64 dmg/zip 与 Linux amd64 AppImage/deb 均已就位，说明跨平台构建链路正常。\n- 发布说明同时提供面向人和面向 AI Agent 的两种格式（release notes 与纯 Markdown changelog），延续其面向 Agent 消费的发布规范。\n\n## Stanford HAI\n- 活动日历新增 12-09 10:00 PT 网络研讨会《Flattening Your Organization: How to Minimize the Mess》（Bob Sutton + Rebecca Hinds），标签为 Automation、Workforce/Labor，属 AI 组织结构与企业落地方向。\n- 新增 12-14 12:00 PT 讲座《AI and the Production of Ideas》（Annie Liang），标签为 Machine Learning、Industry/Innovation、Economy/Markets，从经济学视角建模 AI 对创意产出的影响。\n- 既有条目（12-09 创作者研究研讨、12-14 神经计算研讨、2027 CNDS Symposium、PhyStat 2027）无变动。",
+  "signals": [
+    {
+      "title": "WorkBuddy 发布 5.12.3，修复启动、升级与数据迁移阻断性问题",
+      "vendor": "Tencent",
+      "severity": "major",
+      "summary": "12-04 官方 Changelog 上线 5.12.3，13 项修复覆盖桌面快捷方式反复提示无法安全启动、macOS 更新后停留旧版本、非应用程序目录升级失败、资料库迁移到其他磁盘或 iCloud 后网络异常、离线发送消息报请求参数无效、历史会话发送失败与任务中断、多图与长文本任务提前结束、产物卡片不显示、插件与 MCP 调用失败等；5.12.2 仍处灰度。",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/Changelog"
+    },
+    {
+      "title": "OpenClaw 发布稳定版 2026.12.2",
+      "vendor": "OpenClaw",
+      "severity": "major",
+      "summary": "12-03 发布 2026.12.2，含 108 commits、65 PR、38 contributors，产出 npm 包与 Linux AppImage/deb、macOS arm64 dmg 等 23 项资产，附带 release evidence、npm preflight 与发布 CI 报告；此后为 2026.12.1 大版本后的收敛式稳定更新。",
+      "source": "https://github.com/openclaw/openclaw/releases"
+    },
+    {
+      "title": "Stanford HAI 新增组织扁平化网络研讨与 AI 创意生产讲座",
+      "vendor": "Stanford HAI",
+      "severity": "major",
+      "summary": "活动日历新增 12-09 免费网络研讨会《Flattening Your Organization: How to Minimize the Mess》，主讲为斯坦福教授 Bob Sutton 与 Glean Work AI Institute 负责人 Rebecca Hinds，属有从业者阵容的组织与劳动力议题；另新增 12-14 讲座《AI and the Production of Ideas》（Annie Liang），从经济学角度讨论对 AI 的依赖如何影响创意产出的成本与相关性。",
+      "source": "https://hai.stanford.edu/events"
+    }
+  ],
+  "new_state": {
+    "workbuddy_changelog": {
+      "last_seen_summary": "最新为 5.12.3（12-04），13 项修复集中在启动升级、资料库迁移、会话中断与插件工具调用；5.12.2 仍灰度，5.12.0 系列功能继续灰度推进",
+      "fetched_at": "2026-12-04T04:35:00Z"
+    },
+    "tencent_cloud_workbuddy": {
+      "last_seen_summary": "社区最新仍为 11-28 Claw 微信端心得与 11-13 出货明细表实操，无新增文章",
+      "fetched_at": "2026-12-04T04:35:00Z"
+    },
+    "manus_blog": {
+      "last_seen_summary": "最新仍为 11-16 Godot 基金会白金赞助，其次 11-06 数据 Agent 复盘，无新博文",
+      "fetched_at": "2026-12-04T04:35:00Z"
+    },
+    "coze_studio_releases": {
+      "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi

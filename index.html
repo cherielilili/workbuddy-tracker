@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>AI Agent 赛道日报 2026-12-03</title>
+<title>AI Agent 赛道日报 2026-12-05</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root {
@@ -95,36 +95,57 @@
   <header>
     <h1>AI Agent 赛道日报</h1>
     <div class="meta">
-      <span>2026-12-03</span>
-      <span class="count-major">重大信号 × 1</span>
-      <span class="count-minor">常规更新 × 0</span>
+      <span>2026-12-05</span>
+      <span class="count-major">重大信号 × 2</span>
+      <span class="count-minor">常规更新 × 2</span>
     </div>
   </header>
 
   <section class="signals">
     <h2>Signals</h2>
-    <div class="signal pill-major"><span class="vendor">Alibaba</span><span class="title">QwenPaw 发布 v2.3.1-beta.2 预发布版</span><div class="summary">12-03 发布 v2.3.1-beta.2，插件 SDK 1.2 扩展 API 与生命周期管理、插件支持 CLI 命令与扩展点、Tauri 构建新增 Linux deb/AppImage、追加式会话存储与分页历史及原生 Turn 分支、Office 技能同步 Anthropic 2026 年 7 月更新；同时修复 Windows SQLite 路径 500、备份恢复锁竞争、子进程残留等长尾问题。稳定线仍为 v2.3.0.post1。</div><a class="src" href="https://github.com/agentscope-ai/QwenPaw/releases">来源 →</a></div>
+    <div class="signal pill-major"><span class="vendor">Open Source / OpenClaw</span><span class="title">OpenClaw 2026.12.3 稳定版发布：插件安装安全与 Gemini 4 Talk</span><div class="summary">2026-12-05 发布稳定版 2026.12.3。插件安装中断后须经能力批准才可加载；WhatsApp/Matrix 在允许列表无可用条目时拒收消息；模型卡在工具调用时可回退备用模型且不重复执行受限命令；Stop 精确指向运行中的 turn 并保留未被接受的排队消息；ACP 与长会话历史恢复增强，Slack/飞书线程连续性修复；Talk 新增 Gemini 4 Live 与 Live Translate；部分重置需显式 --allow-partial。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div><div class="signal pill-major"><span class="vendor">Stanford HAI</span><span class="title">Stanford HAI 12-09 组织扁平化网络研讨会（Bob Sutton × Glean）</span><div class="summary">12-09 免费公开网络研讨会，斯坦福教授 Bob Sutton 与 Glean Work AI Institute 负责人 Rebecca Hinds 基于一年企业调研，讲解组织扁平化的常见陷阱与五种规避方式，属自动化与劳动力议题，具明确企业从业者阵容。</div><a class="src" href="https://hai.stanford.edu/events">来源 →</a></div><div class="signal pill-minor"><span class="vendor">Tencent</span><span class="title">WorkBuddy 5.12.3 正式版发布</span><div class="summary">12-04 发布 5.12.3，集中修复升级后「无法安全启动」、macOS 升级失败、数据目录迁移后资料库异常、离线发送「请求参数无效」、专家团历史会话中断、多图与长上下文任务提前结束、误显示「用户已取消」、产物卡片不显示、插件与 MCP 调用失败、命令确认弹窗不显示命令等 12 项问题。</div><a class="src" href="https://www.codebuddy.cn/docs/workbuddy/Changelog">来源 →</a></div><div class="signal pill-minor"><span class="vendor">Stanford HAI</span><span class="title">Stanford HAI 12-14 研讨会《AI and the Production of Ideas》</span><div class="summary">Annie Liang 主讲，讨论研究者对 AI 的依赖程度如何降低想法生产成本、提升预期质量，同时使想法之间相关性上升。</div><a class="src" href="https://hai.stanford.edu/events">来源 →</a></div>
   </section>
 
   <main class="report">
-    <h1>AI Agent 赛道日报 2026-12-03</h1>
+    <h1>AI Agent 赛道日报 2026-12-05</h1>
 <h2>摘要</h2>
-<p>今日可观测增量集中在阿里开源 Agent 项目 QwenPaw：v2.3.1-beta.2 预发布上线，主要变化为插件 SDK 1.2 能力扩展、桌面端新增 Linux deb 与 AppImage 打包、会话存储改为追加式并支持分页历史与 Turn 分支。其余厂商官网、开发者社区与代码仓库均无新版本或新公告，赛道处于版本间歇期。</p>
+<p>今日赛道有两项实质增量：OpenClaw 发布稳定版 2026.12.3，重点收紧插件安装安全边界、完善消息访问规则与长会话/ACP 历史恢复，并在 Talk 中接入 Gemini 4 Live；WorkBuddy 发布 5.12.3，集中修复升级、数据迁移、多图与长上下文任务中断等 12 项线上问题。学术侧 Stanford HAI 更新两场活动，其中 12-09 组织扁平化网络研讨会由 Bob Sutton 与 Glean Work AI Institute 负责人 Rebecca Hinds 主讲，带明确企业从业者视角。</p>
 <h2>重大信号</h2>
 <ul>
-<li><strong>[Alibaba] QwenPaw 发布 v2.3.1-beta.2 预发布版</strong>（12-03 08:23 UTC）：距 beta.1（11-23）仅十日，本次为规模化修复与能力补强版本，含插件 SDK 1.2 API 与生命周期管理扩展、插件 CLI 命令与扩展点、桌面端 Tauri 构建新增 Linux deb/AppImage、追加式会话存储与原生 Turn 分支、Office 技能同步 Anthropic 2026 年 7 月更新，并集中修复 Windows 下 SQLite 路径、备份恢复锁竞争、崩溃后子进程残留等长尾问题。<a href="https://github.com/agentscope-ai/QwenPaw/releases">来源</a></li>
+<li><strong>[Open Source / OpenClaw] OpenClaw 2026.12.3 稳定版发布</strong>：插件安装中断后未经能力批准不得加载；WhatsApp 与 Matrix 在允许列表无可用条目时拒收消息，转发大批量时保留发送者角色；模型卡在工具调用时可回退到备用模型且不重复执行已受限命令；Stop 精确指向运行中的 turn；ACP 历史恢复覆盖大段聊天与切换到 Claude Code 后继续的会话；Talk 新增 Gemini 4 Live 与 Live Translate 选项。https://github.com/openclaw/openclaw/releases</li>
+<li><strong>[Stanford HAI] 12-09 组织扁平化网络研讨会（从业者阵容）</strong>：斯坦福教授 Bob Sutton 与 Glean「Work AI Institute」负责人 Rebecca Hinds 基于一年企业调研，分享组织扁平化常见陷阱与五种规避方式，免费公开网络研讨会，归入自动化与劳动力议题。https://hai.stanford.edu/events</li>
+</ul>
+<h2>腾讯 WorkBuddy</h2>
+<ul>
+<li>更新日志出现 5.12.3 正式版（2026-12-04），为 5.12.2 灰度转正后的集中修复版本，主要条目包括：</li>
+<li>修复升级后首次点击桌面快捷方式反复弹出「无法安全启动」需多次重试的问题。</li>
+<li>修复 macOS 更新重启后仍停留旧版本、任务进行中升级后重启失败，以及未安装在「应用程序」目录时升级失败的问题。</li>
+<li>修复数据目录迁移到其他磁盘或 iCloud 后资料库提示网络异常、无法打开的问题。</li>
+<li>修复离线或网络异常时发送消息提示「请求参数无效」无法继续对话，以及部分历史会话发送失败、任务中断的问题。</li>
+<li>修复重新打开含专家团的历史会话时任务意外中断、提示需恢复会话的问题。</li>
+<li>修复单条消息含多张图片或内容较长时任务提前结束的问题。</li>
+<li>修复任务异常中止时误显示「用户已取消」、真实失败原因不可见的问题。</li>
+<li>修复生成文件后首轮回复不显示产物卡片、部分插件工具调用失败、企业微信插件关闭「自动触发」后引用不可用、MCP 应用发送带文件链接消息失败等问题。</li>
+<li>修复命令确认弹窗不显示待执行命令，以及后台任务运行期间切换权限模式后下一轮任务无法继续的问题。</li>
+<li>来源：https://www.codebuddy.cn/docs/workbuddy/Changelog</li>
+<li>社区侧无新增内容，检索结果仍以 11-29 积分获取、11-28 Claw 微信端心得与存量实操教程为主。https://cloud.tencent.com/developer/search/article?q=WorkBuddy</li>
+</ul>
+<h2>Stanford HAI</h2>
+<ul>
+<li>活动日历新增 12-14 研讨会《AI and the Production of Ideas》，讲者 Annie Liang，讨论研究者对 AI 的依赖程度如何影响想法产出成本、质量与想法之间的相关性（机器学习 / 经济与市场议题）。https://hai.stanford.edu/events</li>
+<li>昨日已列 12-09 创作者研究研讨、12-14 神经计算研讨及 2027 年 CNDS、PhyStat 两场会议保持不变。</li>
+</ul>
+<h2>字节 Coze</h2>
+<ul>
+<li>开源版 Coze Studio 最新 release 仍为 V0.5.1，无新版本。https://github.com/coze-dev/coze-studio/releases</li>
 </ul>
 <h2>阿里 QwenPaw</h2>
 <ul>
-<li>版本节奏：v2.3.1-beta.2（Pre-release，12-03 发布），稳定线仍为 v2.3.0.post1，beta.1 至 beta.2 之间合并约 40 余项变更，25 名以上贡献者参与。<a href="https://github.com/agentscope-ai/QwenPaw/releases">来源</a></li>
-<li>插件与开发者体系：插件 SDK 1.2 扩展 API、生命周期管理与开发者工具链（#8764）；插件支持 CLI 命令与扩展点（#8554）；修复插件 RPC 未捕获异常、Windows 路径前缀存储迁移、离线预检环境锁释放。</li>
-<li>会话与上下文：新增追加式会话存储、分页历史与原生 Turn 分支（#8532）；同步修复聊天历史分页与滚动稳定性、steer 消息附件预览、控制台宽表格与代码块横向滚动。</li>
-<li>桌面端与部署：Tauri 构建新增 Linux deb 与 AppImage 打包（#8444）；Docker 镜像补入内置 MCP 前端资源；控制台修复终端 dock 隐藏时挤压聊天区的问题。</li>
-<li>渠道与集成：Telegram 按 forum topic 隔离 Agent 会话（#8857）；飞书表格卡片保留代码围栏、extract_json_key 增加非对象 JSON 防护；Discord 在消息长度限制内保留代码块；本地 QwenPaw 可通过共享 Platform Web App 访问。</li>
-<li>技能体系：Office 技能同步 Anthropic 2026 年 7 月更新（#8479）；技能池卡片与内置更新状态优化，e2e 覆盖技能池自动同步菜单。</li>
-<li>模型与用量计量：Anthropic 缓存 token 计入实时上下文计量（#8060）；4xx 配额错误允许 fallback（#8788）；cron 与 heartbeat 的 token 用量持久化到 turn 记录（#8707）；按声明使用 Responses 的 thinking-off 控制。</li>
-<li>稳定性与崩溃治理：修复 Windows 下 verbatim 路径导致的 SQLite URI 500、备份恢复期间 Agent 启动锁竞争、llama-server 崩溃后残留进程、Windows 会话握手挂起等；creator 侧发布 2.0.7 与 2.0.8（评审恢复、媒体修复、模型规划连续性）。</li>
-<li>CLI 变动：移除废弃的 mission 命令，自动 daemon 健康检查改用 GET 请求。<a href="https://github.com/agentscope-ai/QwenPaw/releases">来源</a></li>
+<li>最新仍为 v2.3.1-beta.2（12-03），内容为插件 RPC 错误日志、Telegram 按论坛主题隔离会话、Linux deb/AppImage 打包、追加式会话存储与 Turn 分支等；无更新版本。https://github.com/agentscope-ai/QwenPaw/releases</li>
+</ul>
+<h2>Manus</h2>
+<ul>
+<li>官方博客最新仍为 11-16 成为 Godot 基金会白金赞助商，无新博文。https://manus.im/blog</li>
 </ul>
   </main>
 
