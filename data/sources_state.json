@@ -1,39 +1,39 @@
 {
   "workbuddy_changelog": {
-    "last_seen_summary": "最新为 5.12.3 正式版（12-04），修复升级「无法安全启动」、macOS 升级失败、数据迁移后资料库异常、多图长上下文任务中断、产物卡片缺失等 12 项；灰度线 5.12.2",
-    "fetched_at": "2026-12-05T04:00:00Z"
+    "last_seen_summary": "最新 5.12.3 正式版（12-04），修复升级无法安全启动、macOS 升级失败、多图长上下文中断等 12 项；灰度线 5.12.2",
+    "fetched_at": "2026-12-06T04:35:00Z"
   },
   "tencent_cloud_workbuddy": {
-    "last_seen_summary": "社区最新仍为 11-29 积分获取攻略、11-28 Claw 微信端心得，另有 11-13 出货明细表实操与 11-06 周报踩坑，无新增",
-    "fetched_at": "2026-12-05T04:00:00Z"
+    "last_seen_summary": "社区最新为 11-29 积分获取攻略、11-28 Claw 微信端心得，另有 11-20 自动签到踩坑与 11-13 出货明细表实操，无新增",
+    "fetched_at": "2026-12-06T04:35:00Z"
   },
   "manus_blog": {
     "last_seen_summary": "最新仍为 11-16 成为 Godot 基金会白金赞助商，此前 11-06 数据 Agent 复盘，无新博文",
-    "fetched_at": "2026-12-05T04:00:00Z"
+    "fetched_at": "2026-12-06T04:35:00Z"
   },
   "coze_studio_releases": {
     "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi 与会话隔离，无新版本",
-    "fetched_at": "2026-12-05T04:00:00Z"
+    "fetched_at": "2026-12-06T04:35:00Z"
   },
   "qwenpaw_releases": {
     "last_seen_summary": "最新为 v2.3.1-beta.2（12-03），插件 SDK 1.2、Linux deb/AppImage、追加式会话存储与 Turn 分支；稳定线 v2.3.0.post1",
-    "fetched_at": "2026-12-05T04:00:00Z"
+    "fetched_at": "2026-12-06T04:35:00Z"
   },
   "openclaw_releases": {
-    "last_seen_summary": "最新稳定版 2026.12.3（12-05），插件安装安全、消息访问规则、模型回退、Stop 精确化、ACP 历史恢复、Gemini 4 Talk；beta 线 2026.12.6-beta.1",
-    "fetched_at": "2026-12-05T04:00:00Z"
+    "last_seen_summary": "最新稳定版 2026.12.3（12-05），插件安装安全、消息访问规则、模型回退、Stop 精确化、ACP 历史恢复；beta 线 2026.12.6-beta.1",
+    "fetched_at": "2026-12-06T04:35:00Z"
   },
   "53ai_openclaw": {
     "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文，此前 11-03 OpenClaw 到 Super Agent 演进长文，无新增",
-    "fetched_at": "2026-12-05T04:00:00Z"
+    "fetched_at": "2026-12-06T04:35:00Z"
   },
   "stanford_hai_events": {
-    "last_seen_summary": "新增 12-09 Bob Sutton 与 Glean 的组织扁平化网络研讨、12-14 Annie Liang 想法生产研讨；另有 12-09 创作者研究、12-14 神经计算及 2027 CNDS、PhyStat 会议",
-    "fetched_at": "2026-12-05T04:00:00Z"
+    "last_seen_summary": "12-09 Bob Sutton 与 Glean 组织扁平化网络研讨、12-14 Annie Liang 想法生产研讨，另有 12-09 创作者研究、12-14 神经计算及 2027 CNDS、PhyStat",
+    "fetched_at": "2026-12-06T04:35:00Z"
   },
   "stanford_hai_news": {
     "last_seen_summary": "最新仍为 11-20 ICU 谵妄视频监测、11-19 州法院生成式 AI 检测、11-18 秋季会议综述，无新增",
-    "fetched_at": "2026-12-05T04:00:00Z"
+    "fetched_at": "2026-12-06T04:35:00Z"
   },
   "workbuddy_official": {
     "last_seen_summary": "最新仍为 5.9.3（10-27）迁移分类选择与100GB上限、Windows升级与sandbox修复；无更新版本",
