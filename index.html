@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>AI Agent 赛道日报 2026-12-06</title>
+<title>AI Agent 赛道日报 2026-12-07</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root {
@@ -95,21 +95,43 @@
   <header>
     <h1>AI Agent 赛道日报</h1>
     <div class="meta">
-      <span>2026-12-06</span>
-      <span class="count-major">重大信号 × 0</span>
+      <span>2026-12-07</span>
+      <span class="count-major">重大信号 × 2</span>
       <span class="count-minor">常规更新 × 0</span>
     </div>
   </header>
 
   <section class="signals">
     <h2>Signals</h2>
-    
+    <div class="signal pill-major"><span class="vendor">Manus</span><span class="title">Manus 2.0 登顶 DesignArena Slides 排行榜第一</span><div class="summary">官方博客 12-07 宣布 Manus 2.0 在 DesignArena 的 Slides 排行榜位列第一，是 Manus 2.0 发布后官方首次以第三方榜单形式对标演示文稿生成能力，未披露分项得分。</div><a class="src" href="https://manus.im/blog">来源 →</a></div><div class="signal pill-major"><span class="vendor">OpenClaw</span><span class="title">OpenClaw 2026.12.4 正式版发布</span><div class="summary">12-07 发布稳定版 2026.12.4：共享会话中断任务不再沿用会话所有者权限续跑，模型策略覆盖 Talk/转写/媒体生成，重启保留已确认的后续指令，网关证书续期失效保护，内置 Codex app-server 0.174.0。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div>
   </section>
 
   <main class="report">
-    <h1>AI Agent 赛道日报 2026-12-06</h1>
+    <h1>AI Agent 赛道日报 2026-12-07</h1>
 <h2>摘要</h2>
-<p>今日赛道无新动态。WorkBuddy、Coze Studio、OpenClaw、QwenPaw、Manus 等各源的最新条目均与上次记录一致，过去 24 小时内没有出现新版本发布、新功能上线或官方公告。Stanford HAI 的新闻与研究条目、活动日历同样无新增，最近一场公开活动仍为 12-09 的组织扁平化网络研讨。</p>
+<p>今日两处主要增量：Manus 官方宣布 Manus 2.0 登顶 DesignArena 演示文稿排行榜第一，为其 Slides 创作能力提供第三方评测背书；OpenClaw 发布 2026.12.4 正式版，重点加固共享会话的重启恢复、模型权限向语音与媒体生成延伸、以及 Claude/Codex ACP 会话稳定性。整体看，赛道重心继续从「能跑通任务」转向「可运维、可授权、可恢复」。</p>
+<h2>重大信号</h2>
+<ul>
+<li>[Manus] 12-07 官方博客发布《Manus 2.0 Ranks #1 on DesignArena's Slides Leaderboard》，Manus 2.0 在 DesignArena 的 Slides 排行榜登顶。这是继 9-28 Manus 2.0（Cascade harness、Cloud Computer、Manus Studio、Cue）发布后，官方首次以第三方榜单形式给出演示文稿生成能力的横向对标结果。来源：https://manus.im/blog</li>
+<li>[OpenClaw] 12-07 发布 openclaw 2026.12.4 正式版，是 2026.12.3 之后的又一次常规稳定版推进，核心变化集中在多用户共享会话的安全恢复、模型策略在非聊天模态的贯通、以及网关证书与 ACP 会话的可靠性。来源：https://github.com/openclaw/openclaw/releases</li>
+</ul>
+<h2>Manus</h2>
+<ul>
+<li>12-07 新博文《Manus 2.0 Ranks #1 on DesignArena's Slides Leaderboard》，官方称 Manus 2.0 在 DesignArena 的 Slides 排行榜位列第一，定位为对 Manus Studio 专业创作链路的验证（https://manus.im/blog）。</li>
+<li>9-28 上线的 Manus 2.0 仍是当前主线版本，包含 Cascade agent harness、Cloud Computer 与 Automations、Manus Studio 及个人 Agent 应用 Cue；其后 10-01 补充 Video Editor 与 Game Dev 能力，本次榜单为其后续传播动作，未伴随版本号变更。</li>
+<li>检索路径下的其他条目（11-16 Godot 基金会白金赞助、11-06 数据 Agent 复盘、10-30 用 Manus 重建 Manus）均为此前已见内容，无新增。</li>
+</ul>
+<h2>OpenClaw</h2>
+<ul>
+<li>12-07 00:27 发布 openclaw 2026.12.4，版本主线仍为 2026.12.x，beta 线保持在 2026.12.6-beta.1（https://github.com/openclaw/openclaw/releases）。</li>
+<li>安全与权限：共享会话中若原始请求者未被保存且有他人加入，中断任务不再以会话所有者权限续跑；Talk、转写、媒体生成开始遵守调用方的模型策略，不再因策略缺少白名单而误阻已配置的非聊天模型；定时任务与手机通知不再继承所有者工具权限，只读会话排期的自动化保持只读。</li>
+<li>可靠性：已确认的后续指令在重启打断启动时仍被保留，父会话重启后子结果仍可取回；网关证书续期不完整或证书链不匹配时不再替换可用证书；Claude 与 Codex ACP 会话在插件清理后仍可启动，保存的 Claude 会话可重开，工具调用后的回复流式输出不再重复既有进度。</li>
+<li>执行面：Agent 可在配对设备与云 worker 上启动仓库型任务，由选定 worker 检出指定分支、标签或提交后开工；Ollama 聊天与视觉服务可分别配置，图像请求走视觉服务并保留其凭据；Linux 重装保留已安装端口，主动停用的 Gateway 在无人值守安装中保持离线。</li>
+<li>体验与内置件：WebChat 在当前轮等待后台命令时提供 Send now；媒体模型列表改为展示示例而非全量目录，供应商拒绝时先询问再切换；内置 Codex app-server 升至 0.174.0。</li>
+<li>修复面：2026.9.9 起的升级可在旧 updater 占用状态库时完成，Doctor 使用带事务的迁移备份；bash 执行严格对齐已批准命令；工作区边界在进程访问、回复附件与状态临时目录上收紧；tar 依赖升级以加固归档处理。</li>
+</ul>
+<h2>其余跟踪源</h2>
+<p>腾讯 WorkBuddy 官方 Changelog、腾讯云开发者社区 WorkBuddy 检索、字节 Coze Studio Releases、阿里 QwenPaw Releases、53AI OpenClaw 专栏、Stanford HAI 新闻与活动日历均无新增内容，本期不展开。</p>
   </main>
 
   <footer>
