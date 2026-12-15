@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>AI Agent 赛道日报 2026-12-15</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root {
+    --bg: #0e1116;
+    --card: #161b22;
+    --card-hover: #1c2230;
+    --border: #2a313c;
+    --text: #e6edf3;
+    --text-muted: #8b949e;
+    --accent: #6aa3d4;
+    --accent-strong: #4a86c0;
+    --major: #d97757;
+    --minor: #6e7681;
+    --link: #79b8ff;
+    --shadow: 0 1px 3px rgba(0,0,0,0.4);
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei",
+                 "Segoe UI", Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 0;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 880px; margin: 0 auto; padding: 48px 24px 80px; }
+  header { margin-bottom: 40px; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+  header h1 { font-size: 28px; font-weight: 600; margin: 0 0 8px; letter-spacing: -0.01em; }
+  header .meta { color: var(--text-muted); font-size: 14px; }
+  header .meta span + span { margin-left: 16px; }
+  .count-major { color: var(--major); font-weight: 600; }
+  .count-minor { color: var(--minor); }
+
+  section.signals { margin-bottom: 48px; }
+  section.signals h2 { font-size: 18px; font-weight: 600; margin: 0 0 16px; color: var(--text-muted);
+                       text-transform: uppercase; letter-spacing: 0.08em; font-size: 12px; }
+  .signal {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left-width: 3px;
+    border-radius: 6px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+    box-shadow: var(--shadow);
+    transition: background 0.15s;
+  }
+  .signal:hover { background: var(--card-hover); }
+  .signal.pill-major { border-left-color: var(--major); }
+  .signal.pill-minor { border-left-color: var(--minor); }
+  .signal .vendor {
+    display: inline-block; font-size: 11px; padding: 2px 8px;
+    border-radius: 3px; background: rgba(106,163,212,0.12); color: var(--accent);
+    margin-right: 10px; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600;
+  }
+  .signal .title { font-weight: 600; color: var(--text); }
+  .signal .summary { color: var(--text-muted); font-size: 14px; margin-top: 6px; line-height: 1.55; }
+  .signal .src { font-size: 12px; color: var(--accent); text-decoration: none; margin-top: 8px; display: inline-block; }
+  .signal .src:hover { color: var(--accent-strong); text-decoration: underline; }
+
+  main.report { background: var(--card); border: 1px solid var(--border); border-radius: 8px;
+                padding: 32px 36px; box-shadow: var(--shadow); }
+  main.report h1 { display: none; }
+  main.report h2 { font-size: 20px; font-weight: 600; margin: 32px 0 16px;
+                   padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  main.report h2:first-child { margin-top: 0; }
+  main.report h3 { font-size: 16px; font-weight: 600; margin: 24px 0 12px; color: var(--accent); }
+  main.report p { margin: 12px 0; }
+  main.report ul, main.report ol { padding-left: 24px; }
+  main.report li { margin: 6px 0; }
+  main.report a { color: var(--link); text-decoration: none; }
+  main.report a:hover { text-decoration: underline; }
+  main.report code { background: rgba(106,163,212,0.1); padding: 2px 6px;
+                     border-radius: 3px; font-size: 0.92em; }
+  main.report blockquote { border-left: 3px solid var(--accent); padding-left: 16px;
+                           color: var(--text-muted); margin: 16px 0; }
+  main.report table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  main.report th, main.report td { padding: 10px 12px; border: 1px solid var(--border);
+                                    text-align: left; }
+  main.report th { background: rgba(106,163,212,0.08); font-weight: 600; }
+
+  footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
+           color: var(--text-muted); font-size: 12px; text-align: center; }
+  footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>AI Agent 赛道日报</h1>
+    <div class="meta">
+      <span>2026-12-15</span>
+      <span class="count-major">重大信号 × 4</span>
+      <span class="count-minor">常规更新 × 0</span>
+    </div>
+  </header>
+
+  <section class="signals">
+    <h2>Signals</h2>
+    <div class="signal pill-major"><span class="vendor">Tencent</span><span class="title">WorkBuddy 5.13.0 灰度发布</span><div class="summary">新增临时对话、连接器推荐安装引导、自定义智能体多模型配置、高级用量策略等十余项功能，并修复长任务 60 秒必失败等大量问题</div><a class="src" href="https://www.codebuddy.cn/docs/workbuddy/Changelog">来源 →</a></div><div class="signal pill-major"><span class="vendor">Alibaba</span><span class="title">QwenPaw v2.3.1 正式版发布</span><div class="summary">新增 Mobile Web App 手机端工作区与审批、会话分叉、Linux .deb 桌面包、ReMeLight 独立记忆模型，本地 LLM 与 MCP 等迁移为官方插件</div><a class="src" href="https://github.com/agentscope-ai/QwenPaw/releases">来源 →</a></div><div class="signal pill-major"><span class="vendor">Open Source</span><span class="title">OpenClaw 2026.12.12 稳定版及 12.15-beta.1</span><div class="summary">稳定版自 2026.12.4 推进至 2026.12.12；新 beta 带来 iPhone 侧聊、ACP 中途纠偏、可信代理委派与本地模型直下载</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div><div class="signal pill-major"><span class="vendor">Stanford HAI</span><span class="title">Stanford HAI 发布六场 AI 研讨综述</span><div class="summary">12-14 汇总六场研讨，覆盖 AI 对就业、医疗、个人金融与安全的影响；另 12-08 发布基准测试禁言条款政策研究</div><a class="src" href="https://hai.stanford.edu/news">来源 →</a></div>
+  </section>
+
+  <main class="report">
+    <h1>AI Agent 赛道日报 2026-12-15</h1>
+<h2>摘要</h2>
+<p>今日赛道版本发布密集：腾讯 WorkBuddy 灰度推送 5.13.0/5.13.1，带来临时对话、自定义智能体多模型与企业级用量策略；阿里 QwenPaw 发布 v2.3.1 正式版，上线移动端 Web App；开源 OpenClaw 推出 2026.12.12 稳定版并放出 2026.12.15-beta.1，强化 iPhone 端与委派能力。Manus 新增客户案例，Stanford HAI 发布六场 AI 研讨综述与基准测试「禁言条款」研究。</p>
+<h2>重大信号</h2>
+<ul>
+<li>[Tencent] WorkBuddy 5.13.0 灰度发布：临时对话、连接器推荐引导、自定义智能体多模型配置、高级用量策略等十余项新功能（https://www.codebuddy.cn/docs/workbuddy/Changelog）</li>
+<li>[Alibaba] QwenPaw v2.3.1 正式版发布：新增 Mobile Web App、会话分叉、Linux .deb 桌面包、ReMeLight 记忆独立模型（https://github.com/agentscope-ai/QwenPaw/releases）</li>
+<li>[Open Source] OpenClaw 2026.12.12 稳定版发布，2026.12.15-beta.1 预发：iPhone 侧聊、ACP 中途纠偏、可信代理委派（https://github.com/openclaw/openclaw/releases）</li>
+<li>[Stanford HAI] 六场 AI 研讨综述发布，覆盖就业、医疗、个人金融与安全议题（https://hai.stanford.edu/news）</li>
+</ul>
+<h2>腾讯 WorkBuddy</h2>
+<ul>
+<li>5.13.0 灰度版（12-09）上线：新增临时对话（继承主对话上下文、共享工作文件）、连接器推荐与对话内唤起安装引导、语音输入错误提示、资料库快捷方式、移动端登录与远程连接独立开关、高级用量策略（总限额上叠加单模型限额）、企业网盘容量展示、自定义智能体多模型配置且发布后可切换；团队工作台分享与发布分离，支持发布到灵感社区；并修复长任务超 60 秒必失败、专家团派单错位等大量问题</li>
+<li>5.13.1 灰度版（12-10）：修复专家团终止后计时、锁屏定时任务误执行、升级后部分会话无法打开、AI 编辑 HTML 重复开页签等 8 项问题</li>
+</ul>
+<h2>Manus</h2>
+<ul>
+<li>12-08 客户故事：16 岁创业者用 Manus 创建公司并成功出售（https://manus.im/blog）</li>
+</ul>
+<h2>阿里 QwenPaw</h2>
+<ul>
+<li>v2.3.1 正式版（12-15）：新增 Mobile Web App，可在手机浏览器切换云端与本地工作区、继续会话、处理审批，支持本地 Console 扫码配对登录与添加到主屏</li>
+<li>会话能力：支持从指定轮次分叉新会话、长会话分页加载、引用回复文本、跨端重连续传</li>
+<li>桌面与创作：QwenPaw Desktop 新增 x86_64 Linux .deb 包（支持 Ubuntu 24.04+/Debian 13+）；ReMeLight 记忆写入支持独立模型；Creator 升级 2.0.8，视频分段连续性与技能市场改进</li>
+<li>插件与渠道：Plugin SDK 1.2 扩展生命周期管理与 CLI 注册；Telegram 按话题隔离会话、QQ 一对一流式回复；本地 llama.cpp、MCP、本地 Whisper、Codex/Qoder 后端迁移为官方插件；追加式会话存储降低长会话存储开销</li>
+<li>此前 12-11 曾发布 v2.3.1-beta.3 预发版</li>
+</ul>
+<h2>OpenClaw</h2>
+<ul>
+<li>最新稳定版推进至 2026.12.12（此前为 2026.12.4），其间发布 2026.12.9/12.10/12.11 等版本</li>
+<li>2026.12.15-beta.1 预发亮点：iPhone 侧聊（Side Chat）可在不中断 Agent 工作的情况下就会话提问；ACP Agent 支持工作中途接收纠偏消息；Gateway 主机可直接经 llmman/Ollama 下载本地模型；回复失败时 Control UI 给出原因与恢复操作；重启后会话可接回子 Agent 已完成结果</li>
+<li>委派机制：可授权可信 Agent 代起独立工作会话，命名 worker 可选用独立工具限制；共享会话参与者可见工具与拒绝原因</li>
+<li>iPhone 端增强：会话信息页查看变更文件与 diff、上下文占用分类、完成通知、引用来源面板等</li>
+</ul>
+<h2>Stanford HAI</h2>
+<ul>
+<li>12-14《News From the Workplace to the World Stage》：汇总六场 HAI 研讨，探讨 AI 对就业、医疗、个人金融与安全的影响（https://hai.stanford.edu/news）</li>
+<li>12-08 基准测试研究：斯坦福学者记录 AI 基准「禁言条款」（gag clauses）的抬头趋势，或威胁测量与问责，涉监管与政策议题</li>
+<li>活动日历更新：Marlowe「AI + Data for Science」系列公布 2027 年 1-2 月排期（Michael Frank、E.J. Chichilnisky、Emma Alexander 等主讲）；CNDS Symposium 2027 定于 1 月 19 日；AI+Education Summit 2027 定于 2 月 11 日（https://hai.stanford.edu/events）</li>
+</ul>
+  </main>
+
+  <footer>
+    自动生成 · <a href="https://github.com/cherielilili/workbuddy-tracker">github.com/cherielilili/workbuddy-tracker</a>
+  </footer>
+</div>
+</body>
+</html>

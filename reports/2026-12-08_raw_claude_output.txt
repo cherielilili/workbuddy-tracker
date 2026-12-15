@@ -1,0 +1,60 @@
+{
+  "report_md": "# AI Agent 赛道日报 2026-12-08\n\n## 摘要\nOpenClaw 于今日凌晨发布 2026.12.6-beta.3，48 个 PR 集中修复会话可靠性、安装升级与 Gateway/ACP 策略执行，标签列表同时出现 2026.12.5 稳定版，稳定线较昨日记录的 2026.12.4 前移。Stanford HAI 发布关于基准测试封口条款（benchmark gag clauses）的政策研究，直指评测与问责体系的法律风险；活动日历新增 2027 年 AI+Education Summit。其余厂商今日无新增可读动态。\n\n## 重大信号\n- [Stanford HAI] 12-08 新闻《Benchmarking Is Central to AI. But You Might Be Sued for It.》：系统记录基准测试保密与封口条款（benchmark gag clauses）抬头，认为其可能扼杀 AI 领域最关键的测量与问责手段，属监管与政策方向的重要表态。https://hai.stanford.edu/news\n\n## Open Source / OpenClaw\n- 2026.12.6-beta.3（12-08 07:59，Pre-release）：会话可靠性方面修复新云会话首个排队 turn 丢失、子任务等待在请求方结束后未关闭、大会话列表分页返回不完整；安装升级方面校验 Git 安装的指定 commit、npm 安装锁定所选 registry 与 beta 版本、二次安装不再被误判为需更新拒绝执行。https://github.com/openclaw/openclaw/releases\n- Gateway 与 ACP：对直接工具调用强制执行已配置策略，通过 HTTP 与 WebSocket 等待启动就绪，启动 ACP agent 时保留会话权限；渠道侧修复 mention 标签影响指令行为、严格问题归属，阻止 agent 反应自动批准 WhatsApp 请求，Google Chat 审批卡改为投递到原 space 与 thread。\n- 上下文压缩：摘要指令与输出适配紧上下文窗口，按 provider 计量做工具循环预算，工具批次结束后允许 context engine 主动请求压缩，并支持在每轮前注入运行时上下文而不重写 transcript。\n- 版本线：标签列表同时可见 2026.12.5 稳定版与 2026.12.6-beta.1/beta.2，说明 beta 与稳定双线并行推进；本次更新还包含 Discord 队列回复保留在新 thread、语音通话结束态与提醒送达超时不重跑等修复。\n\n## Stanford HAI\n- 12-08 新闻《Benchmarking Is Central to AI. But You Might Be Sued for It.》：由 Shana Lynch 撰写，聚焦监管、政策与治理及隐私/安全议题，指出基准测试对 AI 生态的枢纽作用正被合同层面的封口条款侵蚀，需从法律与制度侧修补。https://hai.stanford.edu/news\n- 活动日历新增 2027-02-11《AI+Education Summit 2027》，聚合研究者、教育者、技术负责人、政策制定者与资助方，讨论证据如何引导 AI 时代的学习形态；此前已列出的 12-09 Bob Sutton 与 Glean 组织扁平化网络研讨、12-14 Annie Liang《AI and the Production of Ideas》仍为本周近场活动。https://hai.stanford.edu/events",
+  "signals": [
+    {
+      "title": "Stanford HAI 发布基准测试封口条款政策研究",
+      "vendor": "Stanford HAI",
+      "severity": "major",
+      "summary": "12-08 新闻《Benchmarking Is Central to AI. But You Might Be Sued for It.》记录 benchmark gag clauses 抬头，认为此类条款可能切断 AI 测量与问责的关键路径，属政策/监管简报级内容。",
+      "source": "https://hai.stanford.edu/news"
+    },
+    {
+      "title": "OpenClaw 发布 2026.12.6-beta.3",
+      "vendor": "Open Source / OpenClaw",
+      "severity": "minor",
+      "summary": "12-08 凌晨 Pre-release，48 个 PR：会话可靠性与安装升级校验修复、Gateway/ACP 强制策略执行、上下文压缩预算与主动压缩能力；标签列表同时出现 2026.12.5 稳定版。",
+      "source": "https://github.com/openclaw/openclaw/releases"
+    },
+    {
+      "title": "Stanford HAI 日历新增 AI+Education Summit 2027",
+      "vendor": "Stanford HAI",
+      "severity": "minor",
+      "summary": "活动页新增 2027-02-11 AI+Education Summit 2027，聚合研究者、教育者、政策制定者与资助方，讨论证据驱动的 AI 学习形态。",
+      "source": "https://hai.stanford.edu/events"
+    }
+  ],
+  "new_state": {
+    "workbuddy_changelog": {
+      "last_seen_summary": "最新仍为 5.12.3 正式版（12-04），修复升级无法安全启动、macOS 升级失败、多图长上下文中断等 12 项；灰度线 5.12.2 无变化",
+      "fetched_at": "2026-12-08T08:20:00Z"
+    },
+    "tencent_cloud_workbuddy": {
+      "last_seen_summary": "社区最新仍为 11-29 积分获取攻略与写周报踩坑、11-28 Claw 微信端心得，此前 11-20 自动签到、11-13 出货明细表，无新增",
+      "fetched_at": "2026-12-08T08:20:00Z"
+    },
+    "manus_blog": {
+      "last_seen_summary": "最新仍为 12-07 Manus 2.0 登顶 DesignArena Slides 榜；此前 11-16 Godot 白金赞助、11-06 数据 Agent 复盘，无新增",
+      "fetched_at": "2026-12-08T08:20:00Z"
+    },
+    "coze_studio_releases": {
+      "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi 与会话隔离，无新版本",
+      "fetched_at": "2026-12-08T08:20:00Z"
+    },
+    "qwenpaw_releases": {
+      "last_seen_summary": "最新仍为 v2.3.1-beta.2（12-03），插件 SDK 1.2、Linux deb/AppImage、追加式会话存储与 Turn 分支；稳定线 v2.3.0.post1",
+      "fetched_at": "2026-12-08T08:20:00Z"
+    },
+    "openclaw_releases": {
+      "last_seen_summary": "最新 2026.12.6-beta.3（12-08），会话可靠性与安装升级校验修复、Gateway/ACP 策略执行、上下文压缩调优，48 PR；标签列表见 2026.12.5 稳定版",
+      "fetched_at": "2026-12-08T08:20:00Z"
+    },
+    "53ai_openclaw": {
+      "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文，此前 11-03 OpenClaw 到 Super Agent 演进长文，无新增",
+      "fetched_at": "2026-12-08T08:20:00Z"
+    },
+    "stanford_hai_news": {
+      "last_seen_summary": "新增 12-08 基准测试封口条款政策研究；此前 11-20 ICU 谵妄视频监测、11-19 州法院生成式 AI 检测、11-18 秋季会议综述",
+      "fetched_at": "2026-12-08T08:20:00Z"
+    },
+    "stanford_hai_events": {
+      "last_seen_summary": "新增 2027-02-11 AI+Education Summit 2027；近场为 12-09 Sutton 与 Glean 组织扁平化网络研讨、12-14 Annie

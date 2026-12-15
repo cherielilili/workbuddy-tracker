@@ -1,0 +1,67 @@
+{
+  "report_md": "# AI Agent 赛道日报 2026-12-09\n\n## 摘要\n腾讯 WorkBuddy 灰度发布 5.13.0，一次性加入临时对话、连接器推荐安装引导与企业侧用量/权限管控等大批能力，并修复长任务 60 秒超时等 30 余项问题；OpenClaw 推送稳定版 2026.12.6，聚合 5,134 次提交与 217 位贡献者。研究侧，Stanford HAI 发布关于基准测试封口条款可能引发诉讼的监管分析，指出评测与问责机制正面临法律风险。\n\n## 重大信号\n- [Tencent] WorkBuddy 5.13.0 灰度发布：新增临时对话、自定义菜单打开方式、连接器推荐安装引导、高级用量策略（单模型限额叠加总限额）、自定义智能体多模型配置、企业套件强制下发，并修复长任务超 60 秒必失败、工具循环调用等问题。https://www.codebuddy.cn/docs/workbuddy/Changelog\n- [Open Source / OpenClaw] OpenClaw 发布稳定版 2026.12.6（12-09），含 5,134 commits、3,422 PR、217 位贡献者，同时产出 dependency-evidence 与 release-manifest 校验文件；12-08 已发 12.6-beta.3。https://github.com/openclaw/openclaw/releases\n- [Stanford HAI] 12-08 文章《Benchmarking Is Central to AI. But You Might Be Sued for It.》指出基准测试正被 gag 条款限制，可能削弱模型测量与外部问责能力。https://hai.stanford.edu/news\n\n## 腾讯 WorkBuddy\n- 官方 Changelog 新增 5.13.0（2026-12-09，灰度中），稳定线仍为 5.12.3（12-04）。https://www.codebuddy.cn/docs/workbuddy/Changelog\n  - 新增临时对话：继承主对话上下文且可共享工作文件，用于名词解释、方案对照等不打断主对话的场景\n  - 新增自定义菜单打开方式配置（内嵌页面或跳转浏览器），自建应用在浏览器打开时免授权\n  - 新增连接器推荐与安装引导，对话中可直接唤起使用；新增语音输入错误提示\n  - 新增资料库文档与文件夹快捷方式、企业网盘容量展示、云端任务创建时选择分组\n  - 新增高级用量策略：可在总用量限额基础上叠加单模型最高限额，属于面向企业侧的配额管控能力\n  - 新增自定义智能体多模型配置，发布后可自行切换模型；新增企业智能体唤起并预填提示词\n  - 优化团队工作台的分享与发布拆分、专家团成员多次执行收拢展示、专家与连接器配置多语言支持\n  - 修复长任务调用超过 60 秒必定失败、连续调用工具陷入循环、云任务网络波动后卡在思考中、共享路径下文档图片提取失败等 30 余项问题\n\n## OpenClaw\n- releases 页更新稳定版 2026.12.6（12-09 05:44 UTC），构建产物含 amd64 AppImage、deb、linux.json 与 release-manifest、postpublish-evidence 等校验文件。https://github.com/openclaw/openclaw/releases\n- 版本规模：5,134 commits、3,422 pull requests、217 contributors，属于近期体量较大的一次稳定发布\n- 中间版本线：2026.12.5 已发布，2026.12.6-beta.2 / beta.3（12-08）为灰度批次\n- 页面未逐条展开 changelog 正文，具体功能项待后续版本说明确认\n\n## Stanford HAI\n- News 新增 12-08《Benchmarking Is Central to AI. But You Might Be Sued for It.》（作者 Shana Lynch）：记录 benchmark gag 条款的抬头趋势，认为其可能掐断模型测量与问责这一关键环节，归入 Regulation, Policy, Governance 与 Privacy, Safety, Security 标签。https://hai.stanford.edu/news\n- Events 新增 2027 年 Marlowe | AI + Data for Science 春季系列排期：01-06 Michael Frank（儿童语言习得与语言模型的数据效率对比）、01-13 E.J. Chichilnisky、01-20 Ben Domingue、01-27 Emma Alexander（从生物视觉行为推导计算相机设计）。https://hai.stanford.edu/events\n- 另见 12-14 YoungJu Jo 的神经计算数据驱动发现与控制研讨（CNDS Seminar Series），12-09 Bob Sutton 与 Glean 的《Flattening Your Organization》网络研讨为既有排期。",
+  "signals": [
+    {
+      "title": "WorkBuddy 5.13.0 灰度发布",
+      "vendor": "Tencent",
+      "severity": "major",
+      "summary": "2026-12-09 灰度上线，新增临时对话、自定义菜单打开方式、连接器推荐安装引导、高级用量策略（单模型限额叠加总限额）、自定义智能体多模型配置与企业套件强制下发；修复长任务超 60 秒必失败、工具循环调用等 30 余项问题。",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/Changelog"
+    },
+    {
+      "title": "OpenClaw 稳定版 2026.12.6 发布",
+      "vendor": "Open Source / OpenClaw",
+      "severity": "major",
+      "summary": "12-09 推送稳定版 2026.12.6，含 5,134 commits、3,422 PR、217 位贡献者，附带 dependency-evidence 与 release-manifest 校验产物；2026.12.5 亦已发布，12.6-beta.2/3 为灰度批次。",
+      "source": "https://github.com/openclaw/openclaw/releases"
+    },
+    {
+      "title": "Stanford HAI：基准测试 gag 条款或引发诉讼",
+      "vendor": "Stanford HAI",
+      "severity": "major",
+      "summary": "12-08 政策/监管类文章指出 benchmark gag 条款快速增加，可能限制模型评测与外部问责，属于对 AI 治理基础设施的实质性风险提示。",
+      "source": "https://hai.stanford.edu/news"
+    },
+    {
+      "title": "Stanford HAI 公布 2027 Marlowe 系列排期",
+      "vendor": "Stanford HAI",
+      "severity": "minor",
+      "summary": "新增 01-06 Michael Frank（儿童语言与语言模型数据效率）、01-13 E.J. Chichilnisky、01-20 Ben Domingue、01-27 Emma Alexander 等场次，并列出 12-14 YoungJu Jo 神经计算研讨。",
+      "source": "https://hai.stanford.edu/events"
+    }
+  ],
+  "new_state": {
+    "workbuddy_changelog": {
+      "last_seen_summary": "最新 5.13.0（12-09 灰度），新增临时对话、连接器推荐引导、高级用量策略与自定义智能体多模型配置，稳定线 5.12.3",
+      "fetched_at": "2026-12-09T12:00:00Z"
+    },
+    "tencent_cloud_workbuddy": {
+      "last_seen_summary": "社区首页最新仍为 11-20 自动签到踩坑复盘与 11-13 出货明细实操，未见 11 月下旬之后新增",
+      "fetched_at": "2026-12-09T12:00:00Z"
+    },
+    "manus_blog": {
+      "last_seen_summary": "博客最新为 12-07 Manus 2.0 登顶 DesignArena Slides 榜，此前为 11-16 Godot 白金赞助，无新增",
+      "fetched_at": "2026-12-09T12:00:00Z"
+    },
+    "coze_studio_releases": {
+      "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi 与会话隔离，无新版本",
+      "fetched_at": "2026-12-09T12:00:00Z"
+    },
+    "qwenpaw_releases": {
+      "last_seen_summary": "最新 v2.3.1-beta.2（12-03），含插件 SDK 1.2、Linux deb/AppImage 打包与追加式会话存储，稳定线 v2.3.0.post1",
+      "fetched_at": "2026-12-09T12:00:00Z"
+    },
+    "openclaw_releases": {
+      "last_seen_summary": "最新稳定版 2026.12.6（12-09），5134 commits、217 贡献者；中间含 2026.12.5 与 12.6-beta.2/3",
+      "fetched_at": "2026-12-09T12:00:00Z"
+    },
+    "53ai_openclaw": {
+      "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文，此前为 11-03 OpenClaw 到 Super Agent 演进长文，无新增",
+      "fetched_at": "2026-12-09T12:00:00Z"
+    },
+    "stanford_hai_news": {
+      "last_seen_summary": "新增 12-08 基准测试 gag 条款可诉性研究，此前为 11-20 ICU 谵妄视频监测与 11-19 州法院生成式 AI 检测",
+      "fetched_at": "2026-12-09T12:00:00Z"
+    },
+    "stanford_hai_events": {
+      "last_se

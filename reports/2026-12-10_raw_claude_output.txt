@@ -1,0 +1,52 @@
+{
+  "report_md": "# AI Agent 赛道日报 2026-12-10\n\n## 摘要\n腾讯 WorkBuddy 灰度发布 5.13.0，围绕临时对话、连接器推荐引导与单模型用量限额补足企业与个人使用链路；OpenClaw 推送 2026.12.9-beta.3，重点在网关内存占用、子代理协作与 MCP 工具交互；Stanford HAI 刊出基准测试保密条款的法律风险研究，指向评测生态正被合约限制侵蚀。\n\n## 重大信号\n- [Tencent] WorkBuddy 5.13.0 灰度发布（2026-12-09）：新增临时对话、连接器推荐与安装引导、高级用量策略（总限额之上叠加单模型最高限额）、企业网盘容量展示、自定义智能体多模型配置，并修复长任务超 60 秒必失败等 30 余项问题 —— https://www.codebuddy.cn/docs/workbuddy/Changelog\n- [Stanford HAI] 12-08 政策研究新闻《Benchmarking Is Central to AI. But You Might Be Sued for It.》：学者记录基准测试保密条款（benchmark gag clauses）快速上升，可能切断关键的第三方评测与问责手段 —— https://hai.stanford.edu/news\n\n## 腾讯 WorkBuddy\n- 5.13.0 版本（2026-12-09，灰度中）上线，为 12-04 的 5.12.3 之后首个带功能新增的版本：https://www.codebuddy.cn/docs/workbuddy/Changelog\n- 对话侧新增「临时对话」，继承主对话上下文且可共享工作文件，适用于名词解释、方案对照等不打断主线的场景\n- 连接器体验升级：新增推荐与安装引导，可在对话中直接唤起使用；同时新增资料库文档与文件夹快捷方式\n- 用量与计费侧新增高级用量策略，可在总用量限额基础上叠加单个模型的最高限额，企业管理员可据此做模型级成本管控\n- 企业能力补强：企业网盘容量展示、企业智能体唤起并预填提示词、云端任务创建时选择分组、套件强制下发、自定义智能体支持多模型配置并在发布后自行切换\n- 移动端与远程连接拆分为独立开关，可按渠道配置生效范围；新增企业版意见反馈弹窗的智能诊断，并可由管理员管控该入口\n- 团队工作台将「分享」与「发布」拆分，发布后可停用或更新，分享内容可置顶找回，并支持发布到灵感社区\n- 稳定性修复覆盖：长任务调用超 60 秒必定失败、云任务网络波动断连后卡在思考中、连续调用工具陷入循环、云端任务创建失败误报检查网络、鸿蒙 PC 窗口控制图标错位等\n\n## OpenClaw\n- 2026.12.9-beta.3 于 12-10 发布，稳定线此前已推进至 2026.12.7（上次记录为 2026.12.4）：https://github.com/openclaw/openclaw/releases\n- MCP 工具请求补充信息时，客户端可展示输入表单；CLI 转写接受纯音频 MP4；Deepgram 在 Flux 配置为 auto 时可自动检测语种\n- 网关内存治理：长流式回复、已完成的 agent run 与 Codex turn 不再长期驻留内存；大会话列表与会话发现保持响应\n- 子代理协作改进：批次返回完整答案，父会话可在子代理仍在运行时继续对话；完成后让出的失败原因得以保留\n- 权限与安全：设备设置码仅管理员可创建；Gateway 令牌不再出现在助手媒体 URL 中；应用预览与 Gateway 解耦\n- 节点目录突破 128 个工具上限，代理目录可纳入更多工具；Anthropic Messages 在后续轮次重新施加重复指令\n\n## Stanford HAI\n- 新闻：12-08《Benchmarking Is Central to AI. But You Might Be Sued for It.》梳理基准测试保密条款的蔓延及其对评测与问责的抑制效应，属监管与治理方向的研究传播：https://hai.stanford.edu/news\n- 活动日历新增 2027 年 Marlowe 系列课程讲座排期：1-06 Michael Frank（儿童与语言模型的数据效率）、1-13 E.J. Chichilnisky、1-20 Ben Domingue、1-27 Emma Alexander（生物启发计算成像）、2-10 Emily B. Fox，均为周三 16:30–17:30 于 CoDa E160：https://hai.stanford.edu/events\n- 同期可见 1-19 CNDS Symposium 2027 与 AI+Education Summit 入口，12-14 Annie Liang（AI 与想法生产）与 YoungJu Jo（神经计算的数据驱动发现与控制）两场研讨仍在本周日程内",
+  "signals": [
+    {
+      "title": "WorkBuddy 5.13.0 灰度发布：临时对话、连接器推荐引导与单模型用量限额",
+      "vendor": "Tencent",
+      "severity": "major",
+      "summary": "12-09 起灰度 5.13.0，新增临时对话、连接器推荐与安装引导、高级用量策略（总限额之上叠加单模型最高限额）、企业网盘容量展示、套件强制下发、自定义智能体多模型配置，并修复长任务超 60 秒必失败、工具循环调用等 30 余项问题。",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/Changelog"
+    },
+    {
+      "title": "Stanford HAI：基准测试保密条款或切断 AI 问责链条",
+      "vendor": "Stanford HAI",
+      "severity": "major",
+      "summary": "12-08 发布政策与治理方向研究新闻，记录 benchmark gag clauses 快速上升，供应商以合约限制第三方评测与披露，可能削弱模型度量与外部监督，属评测生态的监管风险信号。",
+      "source": "https://hai.stanford.edu/news"
+    },
+    {
+      "title": "OpenClaw 2026.12.9-beta.3：网关内存治理与子代理协作改进",
+      "vendor": "OpenClaw",
+      "severity": "minor",
+      "summary": "12-10 预发布版优化长流式回复与已完成 run 的内存驻留、大会话列表响应，子代理批次返回完整答案且父会话可并行继续；MCP 工具可展示输入表单，节点目录突破 128 工具上限。",
+      "source": "https://github.com/openclaw/openclaw/releases"
+    }
+  ],
+  "new_state": {
+    "workbuddy_changelog": {
+      "last_seen_summary": "最新 5.13.0 灰度（12-09）：临时对话、连接器推荐引导、高级用量策略单模型限额、企业网盘容量、自定义智能体多模型；稳定线 5.12.3（12-04）",
+      "fetched_at": "2026-12-10T04:35:00Z"
+    },
+    "tencent_cloud_workbuddy": {
+      "last_seen_summary": "社区最新仍为 11-29 积分获取攻略、11-28 Claw 微信端心得，另有 11-20 自动签到与 11-13 出货明细表实操，无新增",
+      "fetched_at": "2026-12-10T04:35:00Z"
+    },
+    "manus_blog": {
+      "last_seen_summary": "最新仍为 12-07 Manus 2.0 登顶 DesignArena Slides 榜；此前 11-16 Godot 白金赞助、11-06 数据 Agent 复盘，无新增",
+      "fetched_at": "2026-12-10T04:35:00Z"
+    },
+    "coze_studio_releases": {
+      "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi 与会话隔离，无新版本",
+      "fetched_at": "2026-12-10T04:35:00Z"
+    },
+    "qwenpaw_releases": {
+      "last_seen_summary": "最新仍为 v2.3.1-beta.2（12-03），插件 SDK 1.2、Linux deb/AppImage、追加式会话存储与 Turn 分支；稳定线 v2.3.0.post1",
+      "fetched_at": "2026-12-10T04:35:00Z"
+    },
+    "openclaw_releases": {
+      "last_seen_summary": "最新 2026.12.9-beta.3（12-10）：MCP 工具输入表单、子代理批次完整返回、网关流式回复内存优化、节点工具上限扩展；稳定线推进至 2026.12.7",
+      "fetched_at": "2026-12-10T04:35:00Z"
+    },
+    "53ai_openclaw": {
+      "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文，

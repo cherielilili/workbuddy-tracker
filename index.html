@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>AI Agent 赛道日报 2026-12-07</title>
+<title>AI Agent 赛道日报 2026-12-15</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root {
@@ -95,43 +95,58 @@
   <header>
     <h1>AI Agent 赛道日报</h1>
     <div class="meta">
-      <span>2026-12-07</span>
-      <span class="count-major">重大信号 × 2</span>
+      <span>2026-12-15</span>
+      <span class="count-major">重大信号 × 4</span>
       <span class="count-minor">常规更新 × 0</span>
     </div>
   </header>
 
   <section class="signals">
     <h2>Signals</h2>
-    <div class="signal pill-major"><span class="vendor">Manus</span><span class="title">Manus 2.0 登顶 DesignArena Slides 排行榜第一</span><div class="summary">官方博客 12-07 宣布 Manus 2.0 在 DesignArena 的 Slides 排行榜位列第一，是 Manus 2.0 发布后官方首次以第三方榜单形式对标演示文稿生成能力，未披露分项得分。</div><a class="src" href="https://manus.im/blog">来源 →</a></div><div class="signal pill-major"><span class="vendor">OpenClaw</span><span class="title">OpenClaw 2026.12.4 正式版发布</span><div class="summary">12-07 发布稳定版 2026.12.4：共享会话中断任务不再沿用会话所有者权限续跑，模型策略覆盖 Talk/转写/媒体生成，重启保留已确认的后续指令，网关证书续期失效保护，内置 Codex app-server 0.174.0。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div>
+    <div class="signal pill-major"><span class="vendor">Tencent</span><span class="title">WorkBuddy 5.13.0 灰度发布</span><div class="summary">新增临时对话、连接器推荐安装引导、自定义智能体多模型配置、高级用量策略等十余项功能，并修复长任务 60 秒必失败等大量问题</div><a class="src" href="https://www.codebuddy.cn/docs/workbuddy/Changelog">来源 →</a></div><div class="signal pill-major"><span class="vendor">Alibaba</span><span class="title">QwenPaw v2.3.1 正式版发布</span><div class="summary">新增 Mobile Web App 手机端工作区与审批、会话分叉、Linux .deb 桌面包、ReMeLight 独立记忆模型，本地 LLM 与 MCP 等迁移为官方插件</div><a class="src" href="https://github.com/agentscope-ai/QwenPaw/releases">来源 →</a></div><div class="signal pill-major"><span class="vendor">Open Source</span><span class="title">OpenClaw 2026.12.12 稳定版及 12.15-beta.1</span><div class="summary">稳定版自 2026.12.4 推进至 2026.12.12；新 beta 带来 iPhone 侧聊、ACP 中途纠偏、可信代理委派与本地模型直下载</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div><div class="signal pill-major"><span class="vendor">Stanford HAI</span><span class="title">Stanford HAI 发布六场 AI 研讨综述</span><div class="summary">12-14 汇总六场研讨，覆盖 AI 对就业、医疗、个人金融与安全的影响；另 12-08 发布基准测试禁言条款政策研究</div><a class="src" href="https://hai.stanford.edu/news">来源 →</a></div>
   </section>
 
   <main class="report">
-    <h1>AI Agent 赛道日报 2026-12-07</h1>
+    <h1>AI Agent 赛道日报 2026-12-15</h1>
 <h2>摘要</h2>
-<p>今日两处主要增量：Manus 官方宣布 Manus 2.0 登顶 DesignArena 演示文稿排行榜第一，为其 Slides 创作能力提供第三方评测背书；OpenClaw 发布 2026.12.4 正式版，重点加固共享会话的重启恢复、模型权限向语音与媒体生成延伸、以及 Claude/Codex ACP 会话稳定性。整体看，赛道重心继续从「能跑通任务」转向「可运维、可授权、可恢复」。</p>
+<p>今日赛道版本发布密集：腾讯 WorkBuddy 灰度推送 5.13.0/5.13.1，带来临时对话、自定义智能体多模型与企业级用量策略；阿里 QwenPaw 发布 v2.3.1 正式版，上线移动端 Web App；开源 OpenClaw 推出 2026.12.12 稳定版并放出 2026.12.15-beta.1，强化 iPhone 端与委派能力。Manus 新增客户案例，Stanford HAI 发布六场 AI 研讨综述与基准测试「禁言条款」研究。</p>
 <h2>重大信号</h2>
 <ul>
-<li>[Manus] 12-07 官方博客发布《Manus 2.0 Ranks #1 on DesignArena's Slides Leaderboard》，Manus 2.0 在 DesignArena 的 Slides 排行榜登顶。这是继 9-28 Manus 2.0（Cascade harness、Cloud Computer、Manus Studio、Cue）发布后，官方首次以第三方榜单形式给出演示文稿生成能力的横向对标结果。来源：https://manus.im/blog</li>
-<li>[OpenClaw] 12-07 发布 openclaw 2026.12.4 正式版，是 2026.12.3 之后的又一次常规稳定版推进，核心变化集中在多用户共享会话的安全恢复、模型策略在非聊天模态的贯通、以及网关证书与 ACP 会话的可靠性。来源：https://github.com/openclaw/openclaw/releases</li>
+<li>[Tencent] WorkBuddy 5.13.0 灰度发布：临时对话、连接器推荐引导、自定义智能体多模型配置、高级用量策略等十余项新功能（https://www.codebuddy.cn/docs/workbuddy/Changelog）</li>
+<li>[Alibaba] QwenPaw v2.3.1 正式版发布：新增 Mobile Web App、会话分叉、Linux .deb 桌面包、ReMeLight 记忆独立模型（https://github.com/agentscope-ai/QwenPaw/releases）</li>
+<li>[Open Source] OpenClaw 2026.12.12 稳定版发布，2026.12.15-beta.1 预发：iPhone 侧聊、ACP 中途纠偏、可信代理委派（https://github.com/openclaw/openclaw/releases）</li>
+<li>[Stanford HAI] 六场 AI 研讨综述发布，覆盖就业、医疗、个人金融与安全议题（https://hai.stanford.edu/news）</li>
+</ul>
+<h2>腾讯 WorkBuddy</h2>
+<ul>
+<li>5.13.0 灰度版（12-09）上线：新增临时对话（继承主对话上下文、共享工作文件）、连接器推荐与对话内唤起安装引导、语音输入错误提示、资料库快捷方式、移动端登录与远程连接独立开关、高级用量策略（总限额上叠加单模型限额）、企业网盘容量展示、自定义智能体多模型配置且发布后可切换；团队工作台分享与发布分离，支持发布到灵感社区；并修复长任务超 60 秒必失败、专家团派单错位等大量问题</li>
+<li>5.13.1 灰度版（12-10）：修复专家团终止后计时、锁屏定时任务误执行、升级后部分会话无法打开、AI 编辑 HTML 重复开页签等 8 项问题</li>
 </ul>
 <h2>Manus</h2>
 <ul>
-<li>12-07 新博文《Manus 2.0 Ranks #1 on DesignArena's Slides Leaderboard》，官方称 Manus 2.0 在 DesignArena 的 Slides 排行榜位列第一，定位为对 Manus Studio 专业创作链路的验证（https://manus.im/blog）。</li>
-<li>9-28 上线的 Manus 2.0 仍是当前主线版本，包含 Cascade agent harness、Cloud Computer 与 Automations、Manus Studio 及个人 Agent 应用 Cue；其后 10-01 补充 Video Editor 与 Game Dev 能力，本次榜单为其后续传播动作，未伴随版本号变更。</li>
-<li>检索路径下的其他条目（11-16 Godot 基金会白金赞助、11-06 数据 Agent 复盘、10-30 用 Manus 重建 Manus）均为此前已见内容，无新增。</li>
+<li>12-08 客户故事：16 岁创业者用 Manus 创建公司并成功出售（https://manus.im/blog）</li>
+</ul>
+<h2>阿里 QwenPaw</h2>
+<ul>
+<li>v2.3.1 正式版（12-15）：新增 Mobile Web App，可在手机浏览器切换云端与本地工作区、继续会话、处理审批，支持本地 Console 扫码配对登录与添加到主屏</li>
+<li>会话能力：支持从指定轮次分叉新会话、长会话分页加载、引用回复文本、跨端重连续传</li>
+<li>桌面与创作：QwenPaw Desktop 新增 x86_64 Linux .deb 包（支持 Ubuntu 24.04+/Debian 13+）；ReMeLight 记忆写入支持独立模型；Creator 升级 2.0.8，视频分段连续性与技能市场改进</li>
+<li>插件与渠道：Plugin SDK 1.2 扩展生命周期管理与 CLI 注册；Telegram 按话题隔离会话、QQ 一对一流式回复；本地 llama.cpp、MCP、本地 Whisper、Codex/Qoder 后端迁移为官方插件；追加式会话存储降低长会话存储开销</li>
+<li>此前 12-11 曾发布 v2.3.1-beta.3 预发版</li>
 </ul>
 <h2>OpenClaw</h2>
 <ul>
-<li>12-07 00:27 发布 openclaw 2026.12.4，版本主线仍为 2026.12.x，beta 线保持在 2026.12.6-beta.1（https://github.com/openclaw/openclaw/releases）。</li>
-<li>安全与权限：共享会话中若原始请求者未被保存且有他人加入，中断任务不再以会话所有者权限续跑；Talk、转写、媒体生成开始遵守调用方的模型策略，不再因策略缺少白名单而误阻已配置的非聊天模型；定时任务与手机通知不再继承所有者工具权限，只读会话排期的自动化保持只读。</li>
-<li>可靠性：已确认的后续指令在重启打断启动时仍被保留，父会话重启后子结果仍可取回；网关证书续期不完整或证书链不匹配时不再替换可用证书；Claude 与 Codex ACP 会话在插件清理后仍可启动，保存的 Claude 会话可重开，工具调用后的回复流式输出不再重复既有进度。</li>
-<li>执行面：Agent 可在配对设备与云 worker 上启动仓库型任务，由选定 worker 检出指定分支、标签或提交后开工；Ollama 聊天与视觉服务可分别配置，图像请求走视觉服务并保留其凭据；Linux 重装保留已安装端口，主动停用的 Gateway 在无人值守安装中保持离线。</li>
-<li>体验与内置件：WebChat 在当前轮等待后台命令时提供 Send now；媒体模型列表改为展示示例而非全量目录，供应商拒绝时先询问再切换；内置 Codex app-server 升至 0.174.0。</li>
-<li>修复面：2026.9.9 起的升级可在旧 updater 占用状态库时完成，Doctor 使用带事务的迁移备份；bash 执行严格对齐已批准命令；工作区边界在进程访问、回复附件与状态临时目录上收紧；tar 依赖升级以加固归档处理。</li>
+<li>最新稳定版推进至 2026.12.12（此前为 2026.12.4），其间发布 2026.12.9/12.10/12.11 等版本</li>
+<li>2026.12.15-beta.1 预发亮点：iPhone 侧聊（Side Chat）可在不中断 Agent 工作的情况下就会话提问；ACP Agent 支持工作中途接收纠偏消息；Gateway 主机可直接经 llmman/Ollama 下载本地模型；回复失败时 Control UI 给出原因与恢复操作；重启后会话可接回子 Agent 已完成结果</li>
+<li>委派机制：可授权可信 Agent 代起独立工作会话，命名 worker 可选用独立工具限制；共享会话参与者可见工具与拒绝原因</li>
+<li>iPhone 端增强：会话信息页查看变更文件与 diff、上下文占用分类、完成通知、引用来源面板等</li>
 </ul>
-<h2>其余跟踪源</h2>
-<p>腾讯 WorkBuddy 官方 Changelog、腾讯云开发者社区 WorkBuddy 检索、字节 Coze Studio Releases、阿里 QwenPaw Releases、53AI OpenClaw 专栏、Stanford HAI 新闻与活动日历均无新增内容，本期不展开。</p>
+<h2>Stanford HAI</h2>
+<ul>
+<li>12-14《News From the Workplace to the World Stage》：汇总六场 HAI 研讨，探讨 AI 对就业、医疗、个人金融与安全的影响（https://hai.stanford.edu/news）</li>
+<li>12-08 基准测试研究：斯坦福学者记录 AI 基准「禁言条款」（gag clauses）的抬头趋势，或威胁测量与问责，涉监管与政策议题</li>
+<li>活动日历更新：Marlowe「AI + Data for Science」系列公布 2027 年 1-2 月排期（Michael Frank、E.J. Chichilnisky、Emma Alexander 等主讲）；CNDS Symposium 2027 定于 1 月 19 日；AI+Education Summit 2027 定于 2 月 11 日（https://hai.stanford.edu/events）</li>
+</ul>
   </main>
 
   <footer>
