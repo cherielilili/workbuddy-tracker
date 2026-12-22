@@ -1,0 +1,54 @@
+{
+  "report_md": "# AI Agent 赛道日报 2026-12-16\n\n## 摘要\n今日可读源中仅两处出现新增内容：OpenClaw 发布 2026.12.15-beta.2 预发版，围绕消息投递去重、定时任务结果回传路径、Gateway 异常重启与手机通知内容隔离做了多项加固，同时仓库出现 2026.12.13 正式 tag；Stanford HAI 于 12-15 发布 AI 与网络安全政策简报，直指当 Agent 造成损害时如何向 AI 实验室追责，为本周治理侧最值得关注的信号。\n\n## 重大信号\n- **[Stanford HAI]** 《AI and Cybersecurity: Five Questions Policymakers Must Grapple With》（12-15，Geopolitics and International Security）：斯坦福专家梳理 AI 时代安全格局的变化，并提出政策制定者如何对造成损害的 AI Agent 及其背后实验室实施问责，是 Agent 治理议题本周的要点清单。https://hai.stanford.edu/news\n\n## OpenClaw（开源）\n- 2026.12.15-beta.2 预发版（12-16 05:30 发布）\n  - 投递校验仍在重试时改为等待结果，避免向用户重复发送同一份回复（#201525）\n  - 在命名会话中运行的定时任务，其结果与失败告警回传到创建该任务的聊天（#223071）\n  - 启用 sessions-as-user 后，Gateway 可在非正常退出后重新启动（#222611）\n  - 转发给 Agent 的手机通知被标记为不可信内容，其文本与用户指令隔离（#211997）\n  - 命令审核不再携带会话转录，重复拒绝保持终态（#217119）\n  - 更新提示会说明变更内容并直接链接到 Control UI 的 Updates 入口\n  - 修复：MCP 连接遇到无签发方记录的历史登录时要求重新登录；Android 用配对码校验 Gateway 证书并提示不匹配；Nix 模式下允许加载属主为其他用户的 store 插件；Chat 插件在其他请求结束时不再被踢出；Claude 会话在 Agent 运行中追发消息时每条回复只显示一次；一次性任务让出给子 Agent 后可恢复命令执行；Codex App 首启可使用插件 MCP 登录\n  https://github.com/openclaw/openclaw/releases\n- 仓库出现 openclaw 2026.12.13 正式 tag（本次抓取仅确认版本存在，未取到该 tag 的 release 说明正文）https://github.com/openclaw/openclaw/releases\n\n## Stanford HAI\n- 《AI and Cybersecurity: Five Questions Policymakers Must Grapple With》（12-15）：面向政策制定者的安全议题问答，聚焦 AI 实验室在其 Agent 造成损害时的问责机制。https://hai.stanford.edu/news",
+  "signals": [
+    {
+      "title": "Stanford HAI 发布 AI 与网络安全政策五问",
+      "vendor": "Stanford HAI",
+      "severity": "major",
+      "summary": "12-15 发布政策简报，梳理 AI 时代安全格局变化，并提出政策制定者如何对造成损害的 AI Agent 及其背后实验室实施问责。",
+      "source": "https://hai.stanford.edu/news"
+    },
+    {
+      "title": "OpenClaw 发布 2026.12.15-beta.2 预发版",
+      "vendor": "OpenSource / OpenClaw",
+      "severity": "minor",
+      "summary": "投递校验重试时等待结果避免重复发送；命名会话定时任务结果回传原聊天；手机通知被标记不可信内容；命令审核不再带会话转录；Android 用配对码校验 Gateway 证书；仓库同时出现 2026.12.13 正式 tag。",
+      "source": "https://github.com/openclaw/openclaw/releases"
+    }
+  ],
+  "new_state": {
+    "workbuddy_changelog": {
+      "last_seen_summary": "最新仍为灰度 5.13.1（12-10）修 8 项；5.13.0（12-09）临时对话、连接器引导、多模型智能体、高级用量策略；5.12.3 正式版",
+      "fetched_at": "2026-12-16T06:00:00Z"
+    },
+    "tencent_cloud_workbuddy": {
+      "last_seen_summary": "社区最新仍为 11-29 积分攻略、11-28 Claw 心得、11-20 签到自动化、11-13 出货表实操，无新增",
+      "fetched_at": "2026-12-16T06:00:00Z"
+    },
+    "manus_blog": {
+      "last_seen_summary": "最新 12-08 客户故事 16 岁创业者；12-07 Manus 2.0 登顶 DesignArena Slides 榜；11-16 Godot 赞助，无新增",
+      "fetched_at": "2026-12-16T06:00:00Z"
+    },
+    "coze_studio_releases": {
+      "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi 与会话隔离，无新版本",
+      "fetched_at": "2026-12-16T06:00:00Z"
+    },
+    "qwenpaw_releases": {
+      "last_seen_summary": "最新正式版 v2.3.1（12-15）Mobile Web App、会话分叉、Linux .deb、ReMeLight 独立模型、插件化本地 LLM 与 MCP；前序 beta.3（12-11）",
+      "fetched_at": "2026-12-16T06:00:00Z"
+    },
+    "openclaw_releases": {
+      "last_seen_summary": "新增 2026.12.15-beta.2（12-16）与 2026.12.13 正式 tag；beta.2 含投递去重、定时任务回传、手机通知标记不可信、MCP 重新登录等",
+      "fetched_at": "2026-12-16T06:00:00Z"
+    },
+    "53ai_openclaw": {
+      "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文，此前 11-03 Super Agent 演进长文，无新增",
+      "fetched_at": "2026-12-16T06:00:00Z"
+    },
+    "stanford_hai_news": {
+      "last_seen_summary": "新增 12-15 AI 与网络安全政策五问简报（含 Agent 致害问责）；此前 12-14 六场研讨综述、12-08 基准测试禁言条款研究",
+      "fetched_at": "2026-12-16T06:00:00Z"
+    },
+    "stanford_hai_events": {
+      "last_seen_summary": "仍为 Marlowe 系列 2027 年 1-2 月排期、CNDS Symposium 2027（1-19）、AI+Education Summit 2027（2-11），无新增",
+      "fetched_at": "2026

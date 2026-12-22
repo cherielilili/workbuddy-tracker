@@ -1,39 +1,39 @@
 {
   "workbuddy_changelog": {
-    "last_seen_summary": "最新灰度 5.13.1（12-10）修 8 项；5.13.0（12-09）新增临时对话、连接器引导、智能体多模型、高级用量策略等；5.12.3 正式版",
-    "fetched_at": "2026-12-15T16:00:00Z"
+    "last_seen_summary": "最新 5.13.2 正式版（12-17）修 10 项：微信分享按需检测、长会话保留 2000 条、积分异常消耗与专家团重复累计、资料库权限、存量网页应用发布；5.13.1（12-10）8 项修复；5.13.0（12-09）灰度",
+    "fetched_at": "2026-12-22T04:35:00Z"
   },
   "tencent_cloud_workbuddy": {
-    "last_seen_summary": "社区最新仍为 11-29 积分攻略、11-28 Claw 心得、11-20 签到踩坑、11-13 出货表实操，无新增",
-    "fetched_at": "2026-12-15T16:00:00Z"
+    "last_seen_summary": "社区最新仍为 11-29 积分攻略、11-28 出货表实操、11-13 签到踩坑，无新增",
+    "fetched_at": "2026-12-22T04:35:00Z"
   },
   "manus_blog": {
-    "last_seen_summary": "最新 12-08 客户故事 16 岁创业者售公司；12-07 Manus 2.0 登顶 DesignArena Slides 榜；11-16 Godot 赞助",
-    "fetched_at": "2026-12-15T16:00:00Z"
+    "last_seen_summary": "最新 12-08 客户故事 16 岁创业者；12-07 Manus 2.0 登顶 DesignArena Slides 榜；11-16 Godot 白金赞助，无新增",
+    "fetched_at": "2026-12-22T04:35:00Z"
   },
   "coze_studio_releases": {
     "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi 与会话隔离，无新版本",
-    "fetched_at": "2026-12-15T16:00:00Z"
+    "fetched_at": "2026-12-22T04:35:00Z"
   },
   "qwenpaw_releases": {
-    "last_seen_summary": "最新正式版 v2.3.1（12-15）：Mobile Web App、会话分叉、Linux .deb、ReMeLight 独立模型、插件化本地 LLM/MCP；前序 beta.3（12-11）",
-    "fetched_at": "2026-12-15T16:00:00Z"
+    "last_seen_summary": "最新正式版 v2.3.1（12-15）：Mobile Web App、会话分叉、Linux .deb、ReMeLight 独立模型、插件化本地 LLM/MCP；无新增",
+    "fetched_at": "2026-12-22T04:35:00Z"
   },
   "openclaw_releases": {
-    "last_seen_summary": "最新稳定 2026.12.12；2026.12.15-beta.1 预发：iPhone 侧聊、ACP 中途纠偏、代理委派、本地模型直下载",
-    "fetched_at": "2026-12-15T16:00:00Z"
+    "last_seen_summary": "稳定线至 2026.12.18；最新预发 2026.12.21-beta.1：OpenClaw ID v2、Side Chat、配对设备与云 worker、自动化暂停恢复、Claude 默认 Opus 5.6、Kimi K3.2 Flash、移动端实时摄像头",
+    "fetched_at": "2026-12-22T04:35:00Z"
   },
   "53ai_openclaw": {
-    "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文，此前 11-03 Super Agent 演进长文，无新增",
-    "fetched_at": "2026-12-15T16:00:00Z"
+    "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文、11-03 Super Agent 演进长文，无新增",
+    "fetched_at": "2026-12-22T04:35:00Z"
   },
   "stanford_hai_events": {
-    "last_seen_summary": "新增 Marlowe 系列 2027 年 1-2 月排期（Frank 等）、CNDS Symposium 2027（1-19）、AI+Education Summit 2027（2-11）",
-    "fetched_at": "2026-12-15T16:00:00Z"
+    "last_seen_summary": "Marlowe 系列 2027 年 1-2 月排期（Frank、Chichilnisky、Domingue、Alexander、Fox 等）、CNDS Symposium 2027（1-19）、AI+Education Summit 2027（2-11），无新增",
+    "fetched_at": "2026-12-22T04:35:00Z"
   },
   "stanford_hai_news": {
-    "last_seen_summary": "最新 12-14 六场 AI 研讨综述、12-08 基准测试禁言条款研究；此前 11-20 ICU 监测、11-19 州法院 AI 检测",
-    "fetched_at": "2026-12-15T16:00:00Z"
+    "last_seen_summary": "新增 12-15 网络安全政策五问、12-17 聊天机器人用户受益调查、12-18 2027 年八大预测与年度最热文章",
+    "fetched_at": "2026-12-22T04:35:00Z"
   },
   "workbuddy_official": {
     "last_seen_summary": "最新仍为 5.9.3（10-27）迁移分类选择与100GB上限、Windows升级与sandbox修复；无更新版本",

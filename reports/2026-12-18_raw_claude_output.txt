@@ -1,0 +1,15 @@
+{
+  "report_md": "# AI Agent 赛道日报 2026-12-18\n\n## 摘要\n腾讯 WorkBuddy 灰度 5.13.2，本轮几乎全部围绕积分计量异常与长会话稳定性做修复；OpenClaw 发布 2026.12.18-beta.1，把跨 agent 记忆导入、会话级工具授权、跨会话提问与 Systems 机器监控纳入产品面；Stanford HAI 连续放出 2027 年八位学者预测、AI 聊天机器人用户调查与 AI 网络安全政策问答，教育与政策侧信号密集。\n\n## 重大信号\n- **[Stanford HAI]** 12-17 斯坦福调查《Most Americans Who Use AI Chatbots Say They're Benefiting》：受访的 AI 聊天机器人用户普遍认为个人收益与真实负面影响并存，为公众态度与产品责任讨论提供一手数据 — https://hai.stanford.edu/news\n- **[Stanford HAI]** 12-15 政策向长文《AI and Cybersecurity: Five Questions Policymakers Must Grapple With》：学者阐释 AI 时代安全形态变化，并提出当 AI agent 造成损害时如何向 AI 实验室追责的监管框架 — https://hai.stanford.edu/news\n\n## 腾讯 WorkBuddy\n- 5.13.2 灰度发布（2026-12-17），共 11 项改动 — https://www.codebuddy.cn/docs/workbuddy/Changelog\n  - 优化桌面端个人微信分享检测机制，改为展开分享菜单时按需检测，减少窗口切换与文件预览卡顿\n  - 长会话历史消息恢复能力提升，默认可保留并按需回放的历史记录上限提升至 2000 条\n  - 积分计量专项修复：长会话短暂停顿后上下文被异常裁剪导致积分消耗飙升；专家团及子任务在会话间切换、查看成员详情时已完成任务积分重复累计；多图预览与页面优化任务中 AI 反复看图、进度停滞导致的积分异常高消耗\n  - 其他修复：任务分组关联 Git 目录后创建分支失败；资料库《一键做同款》数据权限校验受阻；资料库产物上传与分享默认可见范围未遵循系统默认权限；存量网页应用因类型校验无法继续发布（同时明确新建应用仅支持绑定单一类型）；本地会话使用资料库上传等内置工具偶现提示工具不存在\n\n## OpenClaw（开源）\n- 2026.12.18-beta.1（12-18）预发 — https://github.com/openclaw/openclaw/releases\n  - Knowledge 支持一次导入所有 agent 已保存记忆，或仅为指定 agent 导入 LanceDB 记忆\n  - 会话创建者可对 guest 的工具调用做一次性批准、整会话放行，或直接写入角色权限\n  - 自动化可基于历史运行结果给出脚本或更清晰指令的建议；agent 可在其他符合条件的会话中提问，由该会话既有 session 就地作答\n  - Systems 页面统一展示 Gateway 与配对机器的实时负载、内存占用及历史图表；一次性提醒在投递重试期间跨重启存活，并在限流恢复后再试\n  - 长会话滚动与下一轮回复准备提速（含 compaction 之后）\n- 同版本其他变更：Knowledge 在管理员接入后为默认 agent 安排每周回顾；可禁用永久命令审批并为审批/拒绝留备注；Code Mode 对受邀请参与者开放 QuickJS；Chat 显示切换模型时携带的上下文量（新增 agents.defaults.contextHandoff.maxBytes 与 windowShare 两个调节项）；ACPX 可列出、恢复、fork ACP agent 自身会话；iPhone 端支持引用选中文本、小组件全屏、从会话打开 Swarm worker 与等待中的子 agent；Requesty 改为浏览器登录\n- 模型与语音侧：Talk 与 Gateway 语音会话支持 Gemini Live 1，听写可用 Voxtral Realtime 3，Telnyx 入站通话可选降噪；Google 侧新增 Lyria 4 音乐生成、列出 Nano Banana 3、支持 Gemini Decision 2 类型化评估\n- releases 列表已出现 2026.12.15 / 2026.12.14 / 2026.12.13 正式版标签，此前 12-15 仍为 beta.1 预览，稳定渠道已升级\n\n## Stanford HAI\n- 12-18《What Will Happen in AI in 2027? Eight Predictions from Stanford HAI Experts》：八位学者分别就早期职业工作者、法院、科学发现以及系统失效时的责任归属给出预测 — https://hai.stanford.edu/news\n- 12-18《Most-Read Stories of 2026》：年度最受关注八篇，涵盖 AI 招聘中的偏见、聊天机器人陪伴的边界等议题 — https://hai.stanford.edu/news\n- 12-17《Most Americans Who Use AI Chatbots Say They're Benefiting》：斯坦福针对聊天机器人使用者的调查显示，个人获益与真实负面影响常同时存在 — https://hai.stanford.edu/news\n- 12-15《AI and Cybersecurity: Five Questions Policymakers Must Grapple With》：专家解释 AI 时代安全格局变化，以及 AI agent 造成损害时如何追责 AI 实验室 — https://hai.stanford.edu/news\n",
+  "signals": [
+    {
+      "title": "Stanford HAI：多数 AI 聊天机器人使用者称自身获益",
+      "vendor": "Stanford HAI",
+      "severity": "major",
+      "summary": "斯坦福对聊天机器人使用者的调查显示，美国人普遍感受矛盾：个人获益与真实负面影响常同时存在，为公众态度与产品责任讨论提供一手数据。",
+      "source": "https://hai.stanford.edu/news"
+    },
+    {
+      "title": "Stanford HAI：政策制定者必须面对的五道 AI 网络安全问题",
+      "vendor": "Stanford HAI",
+      "severity": "major",
+      "summary": "斯坦福专家解析 AI 时代安全形态变化，提出 AI agent

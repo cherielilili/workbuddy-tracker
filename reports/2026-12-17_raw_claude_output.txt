@@ -1,0 +1,20 @@
+{
+  "report_md": "# AI Agent 赛道日报 2026-12-17\n\n## 摘要\n今日赛道动态主要集中在版本迭代：腾讯 WorkBuddy 灰度发布 5.13.2，集中修复积分异常消耗与长会话回放能力；OpenClaw 稳定通道推进至 2026.12.14，并在 beta.3 中引入 ClawRouter 持久推理与内置 Codex 0.178.0；Stanford HAI 则发布面向政策制定者的 AI 与网络安全五问。各厂商的正式版本节奏保持稳定，具体修复集中在用量计费与实际使用体验这两点。\n\n## 重大信号\n- [Tencent] WorkBuddy 灰度发布 5.13.2（12-17），长会话回放上限提至 2000 条，修复多处积分（用量计费）异常，详见 https://www.codebuddy.cn/docs/workbuddy/Changelog\n- [OpenClaw] 2026.12.15-beta.3 发布，ClawRouter 支持持久推理，并内置 Codex 0.178.0，详见 https://github.com/openclaw/openclaw/releases\n- [Stanford HAI] 政策类长文《AI and Cybersecurity: Five Questions Policymakers Must Grapple With》（12-15），讨论 Agent 造成损害时由谁承担责任，详见 https://hai.stanford.edu/news\n\n## 腾讯 WorkBuddy\n- 2026-12-17 发布 5.13.2（灰度中）：长会话历史消息的恢复能力增强，默认可保留并回放的历史记录上限提升至 2000 条；桌面端个人微信分享改成展开分享菜单时再按需检测，减少窗口切换与文件预览时的界面卡顿。https://www.codebuddy.cn/docs/workbuddy/Changelog\n- 与积分（用量计费）相关的修复较为集中：修复长会话短暂停顿后继续对话时、历史上下文被异常裁剪并导致积分消耗异常升高的问题；修复专家团及子任务跨会话切换时、已完成任务的积分被重复累计的问题；修复多图预览与页面优化任务中 AI 反复看图、进度停滞并导致积分异常高消耗的问题。\n- 其余修复包括：任务分组关联 Git 目录后创建分支失败；资料库一键做同款因数据权限校验受阻而无法复刻；已发布的存量网页应用因类型校验被限制，导致无法继续发布（新建应用仅支持绑定单一类型）；本地会话使用资料库等内置工具时，偶现提示工具不存在。\n- 版本节奏：正式线仍为 5.12.3（12-04），5.13.0、5.13.1 与 5.13.2 连续三版维持灰度，主要聚焦稳定性以及计费准确性。\n\n## OpenClaw（开源）\n- 稳定通道推进：releases 列表新增 2026.12.13 与 2026.12.14 两个正式版。此前记录的最新稳定版为 2026.12.12。https://github.com/openclaw/openclaw/releases\n- 2026.12.15-beta.3（12-17 04:36）要点：在大型 session store 下，以及后台预热打断模型准备时，Gateway 仍能稳定启动；编辑运行中的一次性 watcher，不再让它触发两次，但替换后的排程仍会生效；切换模型不再静默把会话迁出原有运行时，如果运行时不可用，OpenClaw 会明确告知用户。\n- 模型路由：ClawRouter 对声明 24 小时保留能力的路由启用 Persistent reasoning，并在该路由失去这一能力时自动回退；内置 Codex 0.178.0，用于 app server 与 ACP；Qwen Token Plan 采用 GLM-5 推理默认值，已安装的 DeepSeek 插件即使尚未启动也保持 V4 Flash 默认。\n- 渠道与端侧修复：iOS 的 Side Chat 与自动化草稿在重连后保留；Telegram 编辑消息时不再丢弃排队问题；Discord 能把上传送到指定 thread，并在语音频道回传已批准的命令结果；WhatsApp 重试失败的定时上传，并在下载停滞四分钟后中止。\n\n## Stanford HAI\n- 12-15 政策类长文《AI and Cybersecurity: Five Questions Policymakers Must Grapple With》：斯坦福专家梳理 AI 时代安全格局的变化，并针对当 Agent 造成损害时、政策制定者如何向 AI 实验室追责提出五个待答问题。https://hai.stanford.edu/news",
+  "signals": [
+    {
+      "title": "WorkBuddy 灰度 5.13.2：长会话回放上限提至 2000 条并集中修复积分异常",
+      "vendor": "Tencent",
+      "severity": "major",
+      "summary": "12-17 灰度发布 5.13.2，共 2 项优化与 11 项修复：长会话历史消息默认可回放上限提升至 2000 条；微信分享改为展开菜单时按需检测以降低卡顿；修复长会话上下文异常裁剪导致积分异常升高、专家团已完成任务积分重复累计、多图预览反复看图导致积分异常高消耗，以及存量网页应用因类型校验无法继续发布等问题。",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/Changelog"
+    },
+    {
+      "title": "OpenClaw 2026.12.15-beta.3 发布，ClawRouter 支持持久推理并内置 Codex 0.178.0",
+      "vendor": "OpenClaw",
+      "severity": "major",
+      "summary": "12-17 发布 beta.3，同时稳定通道新增 2026.12.13 与 2026.12.14。关键变化：Gateway 在大型 session store 与预热打断下稳定启动；切换模型不再静默改变会话运行时；ClawRouter 对 24 小时保留路由启用 Persistent reasoning 并支持回退；内置 Codex 0.178.0，Qwen Token Plan 与 DeepSeek 插件推理默认值调整。",
+      "source": "https://github.com/openclaw/openclaw/releases"
+    },
+    {
+      "title": "Stanford HAI 发布 AI 与网络安全政策五问",
+      "vendor":
