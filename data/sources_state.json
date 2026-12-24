@@ -1,39 +1,39 @@
 {
   "workbuddy_changelog": {
     "last_seen_summary": "最新 5.14.0 灰度版（12-23）：资料库思维导图/流程图、付费专家试用、跨端连接器、项目记忆、安全中心等大量新增与修复；上一版 5.13.2（12-17）",
-    "fetched_at": "2026-12-23T14:30:00Z"
+    "fetched_at": "2026-12-24T10:00:00Z"
   },
   "tencent_cloud_workbuddy": {
-    "last_seen_summary": "社区最新仍为 11-29 积分攻略、11-28 出货表实操、11-13 签到踩坑，无新增",
-    "fetched_at": "2026-12-22T04:35:00Z"
+    "last_seen_summary": "社区最新仍为 11-29 积分攻略、11-28 出货表实操与 Claw 使用心得、11-20 自动签到踩坑、11-13 签到踩坑，无新增",
+    "fetched_at": "2026-12-24T10:00:00Z"
   },
   "manus_blog": {
     "last_seen_summary": "最新 12-08 客户故事 16 岁创业者；12-07 Manus 2.0 登顶 DesignArena Slides 榜；11-16 Godot 白金赞助，无新增",
-    "fetched_at": "2026-12-22T04:35:00Z"
+    "fetched_at": "2026-12-24T10:00:00Z"
   },
   "coze_studio_releases": {
     "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi 与会话隔离，无新版本",
-    "fetched_at": "2026-12-22T04:35:00Z"
+    "fetched_at": "2026-12-24T10:00:00Z"
   },
   "qwenpaw_releases": {
     "last_seen_summary": "最新正式版 v2.3.1（12-15）：Mobile Web App、会话分叉、Linux .deb、ReMeLight 独立模型、插件化本地 LLM/MCP；无新增",
-    "fetched_at": "2026-12-22T04:35:00Z"
+    "fetched_at": "2026-12-24T10:00:00Z"
   },
   "openclaw_releases": {
-    "last_seen_summary": "最新预发 2026.12.21-beta.2（12-23）：升级回滚保留旧聊、Gateway 重启消息顺序、omp pass 支持、GPT-6.2 Cyber 目录、Kimi Code 全上下文；稳定线 2026.12.18",
-    "fetched_at": "2026-12-23T14:30:00Z"
+    "last_seen_summary": "最新预发 2026.12.21-beta.3（12-24）：审批绑定程序与脚本、只读权限跨重启保持、断点续跑、离线草稿保留、捆绑 Codex CLI 与 ACP 0.180.0；稳定线 2026.12.20",
+    "fetched_at": "2026-12-24T10:00:00Z"
   },
   "53ai_openclaw": {
     "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文、11-03 Super Agent 演进长文，无新增",
-    "fetched_at": "2026-12-22T04:35:00Z"
+    "fetched_at": "2026-12-24T10:00:00Z"
   },
   "stanford_hai_events": {
-    "last_seen_summary": "Marlowe 系列 2027 年 1-2 月排期（Frank、Chichilnisky、Domingue、Alexander、Fox 等）、CNDS Symposium 2027（1-19）、AI+Education Summit 2027（2-11），无新增",
-    "fetched_at": "2026-12-22T04:35:00Z"
+    "last_seen_summary": "Marlowe 系列 2027 年 1-2 月排期（Frank、Chichilnisky、Domingue、Alexander、Fox、Dębowski 等）、CNDS Symposium 2027（1-19）、AI+Education Summit 2027（2-11），无新增",
+    "fetched_at": "2026-12-24T10:00:00Z"
   },
   "stanford_hai_news": {
-    "last_seen_summary": "新增 12-15 网络安全政策五问、12-17 聊天机器人用户受益调查、12-18 2027 年八大预测与年度最热文章",
-    "fetched_at": "2026-12-22T04:35:00Z"
+    "last_seen_summary": "新增 12-15 网络安全政策五问、12-17 聊天机器人用户受益调查、12-18 2027 年八大预测与年度最热文章，无更新",
+    "fetched_at": "2026-12-24T10:00:00Z"
   },
   "workbuddy_official": {
     "last_seen_summary": "最新仍为 5.9.3（10-27）迁移分类选择与100GB上限、Windows升级与sandbox修复；无更新版本",
