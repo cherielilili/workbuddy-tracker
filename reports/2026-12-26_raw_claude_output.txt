@@ -1,0 +1,49 @@
+{
+  "report_md": "# AI Agent 赛道日报 2026-12-26\n\n## 摘要\n过去 24 小时三条主线：WorkBuddy 推送 5.14.1 灰度修复版，主要收敛定时任务与项目列表卡顿、连接器首次连接卡住等体验问题；QwenPaw 发布 v2.3.1.post1 累积补丁，加入 creator 2.1.0 视频复刻、llama.cpp GPU 控制与统一账号会话；OpenClaw 稳定线推进至 2026.12.21 并放出 2026.12.24-beta.1，新增插件安装审查卡、OpenClaw ID v2 远程访问、MiniMax-M4 / DeepSeek-Flash 模型可选。\n\n## 重大信号\n- [OpenClaw] 发布 2026.12.24-beta.1，同时稳定线由 2026.12.20 推进至 2026.12.21：升级失败回滚可保留聊天并恢复 HEARTBEAT.md；请求插件或技能改为先展示安装审查卡而非代装；远程访问新配置迁移到 OpenClaw ID v2 并支持 Tailscale / Cloudflare Access 管理员自助开通；模型侧可选 MiniMax-M4，MiniMax Token Plan 账号可使用 DeepSeek-Flash，Abliteration 新增 Arlen-1 与 Large Flash v2；桌面与移动端同步补齐会话搜索、终端排队与记忆导入续跑能力。https://github.com/openclaw/openclaw/releases\n\n## 腾讯 WorkBuddy\n- 5.14.1 灰度版（2026-12-25）上线：优化定时任务列表加载，减少卡顿等待；优化项目与频道合并后的项目列表刷新，避免反复刷新造成卡顿。\n- 修复 macOS 菜单栏图标悬停提示遮挡其他应用浮条；修复首次连接连接器时卡在《正在连接》、需再次点击才成功的问题。\n- 修复文档打印失败无提示、Linux 沙箱环境下回退或还原失败、安装升级时客户端安装包重复下载、PC 端分享任务对话到微信时卡片标题带多余前缀等问题。\n- 版本节奏：5.14.0（12-23，资料库思维导图与流程图、付费专家试用、跨端连接器、项目记忆、安全中心）仍处灰度，5.14.1 为其补丁。https://www.codebuddy.cn/docs/workbuddy/Changelog\n\n## 阿里 QwenPaw\n- 发布 v2.3.1.post1（2026-12-25），为 v2.3.1 的累积补丁，性能与稳定性项为主。\n- 本地模型能力增强：新增 llama.cpp GPU 参数控制与运行时自动更新；Memory 侧说明不健康标签索引并提供重建入口，索引维护改为单飞执行。\n- 产品与平台能力：creator 2.1.0 带来视频复刻与网关媒体；平台统一账号会话、移动端登录与设备管理；控制台支持运行时 base-path 部署。\n- 安全与兼容修复：修复出站 shell 脚本审批绕过；修复 Windows 上传附件路径、macOS Dock 图标对齐、本地工具在 launcher PATH 中丢失；修复微企 bot token 过期后轮询空转；MCP 客户端连接中等待与启动失败上报；插件前端生命周期与跨标签安装加固。\n- 仓库已 bump 版本至 2.3.2b1，进入下一迭代周期。https://github.com/agentscope-ai/QwenPaw/releases\n\n## 开源 OpenClaw\n- 2026.12.24-beta.1（12-25）核心变化：升级失败回滚保留聊天记录并恢复 HEARTBEAT.md；聊天在部分发送后可交付完整答案，并补发 agent 在发送后修改的文件；空闲工作区被删除后可直接发消息或跑自动化恢复会话，无需先还原。\n- 安全与权限：请求插件或技能时改为展示安装审查卡，由用户确认，不再自动代装；连接自有 Telegram 账号采用一次性链接，可在配置时决定是否可见普通群消息，或从聊天中审批变更。\n- 远程与协作：远程访问新配置使用 OpenClaw ID v2，Tailscale / Cloudflare Access 登录的管理员可直接在账号内设置；共享聊天中每位参与者各自存储与加载 Code Mode 值；侧聊改为立即打开草稿、首次发送时才复制父会话。\n- 会话与终端：长对话与分支在压缩后不再全量重载，历史可分页且不跳消息；会话搜索支持部分词与错拼、全角与大小写匹配、Sessions 列表可按设备过滤；终端可引导进行中的 turn 或排队消息与 shell 行。\n- 编排与工具：coordinator 可在项目内启动 worker，sessions_create 以 projectId 取代 cwd，仍传 cwd 的调用会在会话启动前被拒绝；Tool Search 支持按 agent 开关，中文短语内分词与复数识别增强；Anthropic Messages 路由可用托管搜索且子 agent 继承。\n- 模型与渠道：可选 MiniMax-M4、DeepSeek-Flash（需 Token Plan 账号列出），Abliteration 新增 Arlen-1 与 Large Flash v2；语音消息可选用 Google Vertex 转写；入站实时语音通话可复用专用咨询会话，Matrix 支持 pageToken 读取更早历史。\n- 记忆与插件：记忆导入在关闭设置、重启或遇到坏笔记时继续推进，定时聊天导入分批续跑并保留 Learn from Memory 指令；新装插件行为调整，插件文件浏览可在 Control UI 内保留位置。\n- 稳定线由 2026.12.20 推进至 2026.12.21。https://github.com/openclaw/openclaw/releases",
+  "signals": [
+    {
+      "title": "OpenClaw 发布 2026.12.24-beta.1，稳定线推进至 2026.12.21",
+      "vendor": "OpenClaw",
+      "severity": "major",
+      "summary": "预发版带来升级失败回滚保留聊天与 HEARTBEAT.md、插件安装审查卡、远程访问 OpenClaw ID v2、会话压缩后分页不丢消息、coordinator 项目内启 worker（cwd 改 projectId）、模型侧可选 MiniMax-M4 与 DeepSeek-Flash。",
+      "source": "https://github.com/openclaw/openclaw/releases"
+    },
+    {
+      "title": "QwenPaw 发布 v2.3.1.post1 累积补丁",
+      "vendor": "Alibaba",
+      "severity": "minor",
+      "summary": "含 creator 2.1.0 视频复刻与网关媒体、llama.cpp GPU 控制与运行时自动更新、统一账号会话与移动端登录、记忆索引单飞与重建入口，并修复出站 shell 脚本审批绕过与插件生命周期问题，已 bump 至 2.3.2b1。",
+      "source": "https://github.com/agentscope-ai/QwenPaw/releases"
+    },
+    {
+      "title": "WorkBuddy 5.14.1 灰度版发布",
+      "vendor": "Tencent",
+      "severity": "minor",
+      "summary": "以修复为主：定时任务列表加载与项目列表刷新优化、连接器首次连接卡在正在连接、文档打印失败无提示、Linux 沙箱回退失败、安装包重复下载、PC 端分享到微信卡片标题多余前缀。",
+      "source": "https://www.codebuddy.cn/docs/workbuddy/Changelog"
+    }
+  ],
+  "new_state": {
+    "workbuddy_changelog": {
+      "last_seen_summary": "Changelog 最新 5.14.1（12-25 灰度）：定时任务与项目列表加载优化，修复连接器连接卡顿、文档打印无提示、Linux 沙箱回退、安装包重复下载；上一版 5.14.0",
+      "fetched_at": "2026-12-26T04:30:00Z"
+    },
+    "tencent_cloud_workbuddy": {
+      "last_seen_summary": "社区最新仍为 11-29 积分攻略、11-28 出货表实操、11-13 签到踩坑，无新增",
+      "fetched_at": "2026-12-26T04:30:00Z"
+    },
+    "manus_blog": {
+      "last_seen_summary": "最新仍为 12-08 客户故事与 12-07 Manus 2.0 登顶 DesignArena Slides 榜，无新增",
+      "fetched_at": "2026-12-26T04:30:00Z"
+    },
+    "coze_studio_releases": {
+      "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi 与会话隔离，无新版本",
+      "fetched_at": "2026-12-26T04:30:00Z"
+    },
+    "qwenpaw_releases": {
+      "last_seen_summary": "最新 v2.3.1.post1（12-25）：creator 2.1.0 视频复刻、llama.cpp GPU 控制、统一账号会话与移动登录、记忆索引单飞，已 bump 2.3.2b1",
+      "fetched_at": "2026-12-26T04:30:00Z"
+    },
+    "openclaw_releases": {
+      "last_seen_summary": "预发 2026.12.24-beta.1（12-25）：回滚保留聊天与 HEARTBEAT、插件安装审查卡、OpenClaw ID v2、MiniMax-M4 与 DeepSeek-Flash；稳定线 2026.12.21",
+      "fetched_at": "2026-12-26T04:30:

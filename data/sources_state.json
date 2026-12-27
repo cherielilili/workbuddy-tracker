@@ -1,7 +1,7 @@
 {
   "workbuddy_changelog": {
-    "last_seen_summary": "最新 5.14.0 灰度版（12-23）：资料库思维导图/流程图、付费专家试用、跨端连接器、项目记忆、安全中心等大量新增与修复；上一版 5.13.2（12-17）",
-    "fetched_at": "2026-12-24T10:00:00Z"
+    "last_seen_summary": "最新 5.14.1 灰度版（12-25）以加载性能与稳定性修复为主；5.14.0（12-23）新增资料库思维导图/流程图、付费专家试用、跨端连接器等",
+    "fetched_at": "2026-12-27T04:00:00Z"
   },
   "tencent_cloud_workbuddy": {
     "last_seen_summary": "社区最新仍为 11-29 积分攻略、11-28 出货表实操与 Claw 使用心得、11-20 自动签到踩坑、11-13 签到踩坑，无新增",
@@ -16,12 +16,12 @@
     "fetched_at": "2026-12-24T10:00:00Z"
   },
   "qwenpaw_releases": {
-    "last_seen_summary": "最新正式版 v2.3.1（12-15）：Mobile Web App、会话分叉、Linux .deb、ReMeLight 独立模型、插件化本地 LLM/MCP；无新增",
-    "fetched_at": "2026-12-24T10:00:00Z"
+    "last_seen_summary": "最新 v2.3.1.post1（12-25）：creator 2.1.0 视频复刻、llama.cpp GPU 控制、统一账号与移动端登录、记忆索引重建；上一正式版 v2.3.1（12-15）",
+    "fetched_at": "2026-12-27T04:00:00Z"
   },
   "openclaw_releases": {
-    "last_seen_summary": "最新预发 2026.12.21-beta.3（12-24）：审批绑定程序与脚本、只读权限跨重启保持、断点续跑、离线草稿保留、捆绑 Codex CLI 与 ACP 0.180.0；稳定线 2026.12.20",
-    "fetched_at": "2026-12-24T10:00:00Z"
+    "last_seen_summary": "最新预发 2026.12.24-beta.1（12-25）：回滚保留会话、自有 Telegram 机器人、插件安装确认卡、OpenClaw ID v2、MiniMax-M4 与 DeepSeek-Flash；稳定线 2026.12.21",
+    "fetched_at": "2026-12-27T04:00:00Z"
   },
   "53ai_openclaw": {
     "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文、11-03 Super Agent 演进长文，无新增",
