@@ -1,0 +1,43 @@
+{
+  "report_md": "# AI Agent 赛道日报 2026-12-28\n\n## 摘要\n今日赛道整体平稳，唯一新增动态集中于开源 OpenClaw 的预发线迭代：2026.12.24-beta.2 于今日发布，重点补强会话可靠性、任务中断恢复、语音中途纠偏与推荐模型清单。商业产品侧本次未见新版本、新功能或价格策略变化。\n\n## 重大信号\n今日无重大信号（无新产品发布、重大版本更新、价格策略变化或官方公告）。\n\n## 开源 OpenClaw\n- 预发版本 2026.12.24-beta.2 于 12-28 发布（https://github.com/openclaw/openclaw/releases）。\n- 会话可靠性：设备会话（Device chats）在 Gateway 停止或更新打断命令时保留未保存文件以备恢复；长会话在摘要失败后可恢复，不再每条消息重复失败，并在需要手动重试时提示 /compact。\n- 凭证隔离修复：为单个 agent 保存 API key 不再覆盖其它 agent 共用的 key；agent 使用各自的技能设置与密钥，独立网页搜索不再互相复用缓存结果。\n- Gateway 重启恢复：等待中的 helper 任务可找回，会话可批量吸收已投递结果，无需逐条新开一轮。\n- 并发体验：文件读取卡顿、长 transcript 打开或繁忙会话写入 helper 结果期间，其它会话仍可正常回复与保存消息。\n- 浏览器自动化：页面发生变化后拒绝过期引用，避免向错误字段输入内容。\n- 语音能力：语音便签转写后可在任务执行中途纠偏，无需等待任务结束。\n- 模型与上下文：推荐 Kimi 模型清单在 K3.1 Pro 之后加入 K3.2 Flash；Claude 直连 Anthropic API key 请求默认保留旧工具结果以保 prompt cache，可用 contextPruning.anthropicToolClearing 提前清理。\n- 自动化管理：可在会话的 Processes 面板查看并终止自动化遗留命令，删除运行在独立会话中的自动化会停止其命令与服务；自动化所有者删除无需管理员权限。\n- 兼容性说明：本 beta 跳过已发布的 @openclaw/openshell-sandbox 2026.12.20 包（宿主缺少所需 workspace SDK 导出），配置保留，需与匹配的稳定 host 与 provider 配套安装。\n- 安全与治理：已撤销的管理员权限不再保留在已保存的自动化中；聊天中禁用的技能在 agent 执行与回报 helper 结果时保持关闭；openclaw security audit 与 Doctor 新增 Telegram 群组、话题与私聊的发信权限检查。\n- 标签变化：侧栏最新标签列表中出现 2026.12.22（此前记录稳定线为 2026.12.21），本次抓取未含其发布说明，待下一轮验证。",
+  "signals": [
+    {
+      "title": "OpenClaw 预发 2026.12.24-beta.2：会话恢复、语音纠偏与 Kimi K3.2 Flash 推荐",
+      "vendor": "OpenClaw",
+      "severity": "minor",
+      "summary": "12-28 发布的预发版本强化 Gateway 重启后的任务与消息恢复、长会话摘要失败重试、语音消息中途纠偏、浏览器自动化过期引用拒绝，并将 Kimi K3.2 Flash 加入推荐模型；同时跳过不兼容的 openshell-sandbox 2026.12.20 包。",
+      "source": "https://github.com/openclaw/openclaw/releases"
+    }
+  ],
+  "new_state": {
+    "workbuddy_changelog": {
+      "last_seen_summary": "最新仍为 5.14.1 灰度版（12-25）性能与稳定性修复；5.14.0（12-23）资料库思维导图/流程图、付费专家试用、跨端连接器",
+      "fetched_at": "2026-12-28T19:40:00Z"
+    },
+    "tencent_cloud_workbuddy": {
+      "last_seen_summary": "社区无更新，最新仍为 11-29 积分攻略、11-28 出货表实操与 Claw 使用心得、11-20 自动签到踩坑",
+      "fetched_at": "2026-12-28T19:40:00Z"
+    },
+    "manus_blog": {
+      "last_seen_summary": "最新仍为 12-08 客户故事、12-07 Manus 2.0 登顶 DesignArena Slides 榜、11-16 Godot 白金赞助",
+      "fetched_at": "2026-12-28T19:40:00Z"
+    },
+    "coze_studio_releases": {
+      "last_seen_summary": "最新仍为 V0.5.1（02-05），NATS EventBus、knowledge openapi 与会话隔离，无新版本",
+      "fetched_at": "2026-12-28T19:40:00Z"
+    },
+    "qwenpaw_releases": {
+      "last_seen_summary": "最新 v2.3.1.post1（12-25）：creator 2.1.0 视频复刻、llama.cpp GPU 控制、统一账号与移动端登录、记忆索引重建",
+      "fetched_at": "2026-12-28T19:40:00Z"
+    },
+    "openclaw_releases": {
+      "last_seen_summary": "最新预发 2026.12.24-beta.2（12-28）：设备会话文件恢复、长会话摘要重试、语音消息中途纠偏、Kimi K3.2 Flash 推荐；标签出现 2026.12.22",
+      "fetched_at": "2026-12-28T19:40:00Z"
+    },
+    "53ai_openclaw": {
+      "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文、11-03 Super Agent 演进长文、10-26 NemoClaw 实操，无新增",
+      "fetched_at": "2026-12-28T19:40:00Z"
+    },
+    "stanford_hai_news": {
+      "last_seen_summary": "最新仍为 12-18 2027 年八大预测与年度最热文章、12-17 聊天机器人用户受益调查、12-15 网络安全政策五问，无更新",
+      "fetched_at": "2026-12-28T19

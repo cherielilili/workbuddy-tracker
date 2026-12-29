@@ -1,39 +1,39 @@
 {
   "workbuddy_changelog": {
-    "last_seen_summary": "最新 5.14.1 灰度版（12-25）以加载性能与稳定性修复为主；5.14.0（12-23）新增资料库思维导图/流程图、付费专家试用、跨端连接器等",
-    "fetched_at": "2026-12-27T04:00:00Z"
+    "last_seen_summary": "最新 5.14.2 灰度版（12-29）：快捷键提示、桌宠形象、联网搜索与表格 JSON/CSV 导出优化，修复浏览器激活、模型丢失与会话卡死；5.14.1（12-25）稳定性修复",
+    "fetched_at": "2026-12-29T08:00:00Z"
   },
   "tencent_cloud_workbuddy": {
-    "last_seen_summary": "社区最新仍为 11-29 积分攻略、11-28 出货表实操与 Claw 使用心得、11-20 自动签到踩坑、11-13 签到踩坑，无新增",
-    "fetched_at": "2026-12-24T10:00:00Z"
+    "last_seen_summary": "社区新增 12-29 零基础《WorkBuddy 完整版使用教程》；此前为 11-29 积分攻略、11-28 出货表实操、11-20 自动签到踩坑",
+    "fetched_at": "2026-12-29T08:00:00Z"
   },
   "manus_blog": {
-    "last_seen_summary": "最新 12-08 客户故事 16 岁创业者；12-07 Manus 2.0 登顶 DesignArena Slides 榜；11-16 Godot 白金赞助，无新增",
-    "fetched_at": "2026-12-24T10:00:00Z"
+    "last_seen_summary": "最新 12-28 工程博客《How Manus evaluates models across tasks》；12-08 客户故事、12-07 Manus 2.0 登顶 DesignArena Slides 榜",
+    "fetched_at": "2026-12-29T08:00:00Z"
   },
   "coze_studio_releases": {
     "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi 与会话隔离，无新版本",
-    "fetched_at": "2026-12-24T10:00:00Z"
+    "fetched_at": "2026-12-29T08:00:00Z"
   },
   "qwenpaw_releases": {
-    "last_seen_summary": "最新 v2.3.1.post1（12-25）：creator 2.1.0 视频复刻、llama.cpp GPU 控制、统一账号与移动端登录、记忆索引重建；上一正式版 v2.3.1（12-15）",
-    "fetched_at": "2026-12-27T04:00:00Z"
+    "last_seen_summary": "最新 v2.3.1.post1（12-25）：creator 2.1.0 视频复刻、llama.cpp GPU 控制、统一账号与移动端登录、记忆索引重建",
+    "fetched_at": "2026-12-29T08:00:00Z"
   },
   "openclaw_releases": {
-    "last_seen_summary": "最新预发 2026.12.24-beta.1（12-25）：回滚保留会话、自有 Telegram 机器人、插件安装确认卡、OpenClaw ID v2、MiniMax-M4 与 DeepSeek-Flash；稳定线 2026.12.21",
-    "fetched_at": "2026-12-27T04:00:00Z"
+    "last_seen_summary": "12-29 稳定版 2026.12.23（209 commits/183 PR/69 贡献者）；预发 2026.12.24-beta.3（12-28）修共享 Gateway 会话串号与技能本地 Git 保留",
+    "fetched_at": "2026-12-29T08:00:00Z"
   },
   "53ai_openclaw": {
     "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文、11-03 Super Agent 演进长文，无新增",
-    "fetched_at": "2026-12-24T10:00:00Z"
+    "fetched_at": "2026-12-29T08:00:00Z"
   },
   "stanford_hai_events": {
-    "last_seen_summary": "Marlowe 系列 2027 年 1-2 月排期（Frank、Chichilnisky、Domingue、Alexander、Fox、Dębowski 等）、CNDS Symposium 2027（1-19）、AI+Education Summit 2027（2-11），无新增",
-    "fetched_at": "2026-12-24T10:00:00Z"
+    "last_seen_summary": "Marlowe 系列 2027 年 1-2 月排期、CNDS Symposium 2027（1-19）、AI+Education Summit 2027（2-11），无新增",
+    "fetched_at": "2026-12-29T08:00:00Z"
   },
   "stanford_hai_news": {
     "last_seen_summary": "新增 12-15 网络安全政策五问、12-17 聊天机器人用户受益调查、12-18 2027 年八大预测与年度最热文章，无更新",
-    "fetched_at": "2026-12-24T10:00:00Z"
+    "fetched_at": "2026-12-29T08:00:00Z"
   },
   "workbuddy_official": {
     "last_seen_summary": "最新仍为 5.9.3（10-27）迁移分类选择与100GB上限、Windows升级与sandbox修复；无更新版本",
