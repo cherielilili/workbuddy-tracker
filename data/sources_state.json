@@ -1,39 +1,39 @@
 {
   "workbuddy_changelog": {
-    "last_seen_summary": "最新 5.14.2 灰度版（12-29）：快捷键提示、桌宠形象、联网搜索与表格 JSON/CSV 导出优化，修复浏览器激活、模型丢失与会话卡死；5.14.1（12-25）稳定性修复",
-    "fetched_at": "2026-12-29T08:00:00Z"
+    "last_seen_summary": "最新仍为 5.14.2 灰度版（12-29）：发送与换行快捷键提示、桌宠形象更新、联网搜索与表格 JSON/CSV 导出优化，并修复浏览器激活、模型列表丢失、会话卡死等大量问题；5.14.1（12-25）、5.14.0（12-23）灰度",
+    "fetched_at": "2026-12-30T04:35:00Z"
   },
   "tencent_cloud_workbuddy": {
-    "last_seen_summary": "社区新增 12-29 零基础《WorkBuddy 完整版使用教程》；此前为 11-29 积分攻略、11-28 出货表实操、11-20 自动签到踩坑",
-    "fetched_at": "2026-12-29T08:00:00Z"
+    "last_seen_summary": "社区列表仍以 11 月内容为主：11-29 积分攻略、11-28 出货明细表实操、11-20 自动签到踩坑复盘、11-06 材料到 PPT 流程、11-13 外贸表格，未见 12-30 附近新增文章",
+    "fetched_at": "2026-12-30T04:35:00Z"
   },
   "manus_blog": {
-    "last_seen_summary": "最新 12-28 工程博客《How Manus evaluates models across tasks》；12-08 客户故事、12-07 Manus 2.0 登顶 DesignArena Slides 榜",
-    "fetched_at": "2026-12-29T08:00:00Z"
+    "last_seen_summary": "最新仍为 12-28 工程博客《How Manus evaluates models across tasks》，其前为 12-08 客户故事、12-07 Manus 2.0 登顶 DesignArena Slides 榜，无新增",
+    "fetched_at": "2026-12-30T04:35:00Z"
   },
   "coze_studio_releases": {
-    "last_seen_summary": "最新仍为 V0.5.1（02-05）NATS EventBus、knowledge openapi 与会话隔离，无新版本",
-    "fetched_at": "2026-12-29T08:00:00Z"
+    "last_seen_summary": "最新版本仍为 V0.5.1（02-05）：NATS EventBus、knowledge openapi、会话隔离与多项安全修复，无新版本发布",
+    "fetched_at": "2026-12-30T04:35:00Z"
   },
   "qwenpaw_releases": {
-    "last_seen_summary": "最新 v2.3.1.post1（12-25）：creator 2.1.0 视频复刻、llama.cpp GPU 控制、统一账号与移动端登录、记忆索引重建",
-    "fetched_at": "2026-12-29T08:00:00Z"
+    "last_seen_summary": "最新仍为 v2.3.1.post1（12-25）：creator 2.1.0 视频复刻与网关媒体、llama.cpp GPU 控制与运行时自动更新、统一账号与移动端登录、记忆索引重建",
+    "fetched_at": "2026-12-30T04:35:00Z"
   },
   "openclaw_releases": {
-    "last_seen_summary": "12-29 稳定版 2026.12.23（209 commits/183 PR/69 贡献者）；预发 2026.12.24-beta.3（12-28）修共享 Gateway 会话串号与技能本地 Git 保留",
-    "fetched_at": "2026-12-29T08:00:00Z"
+    "last_seen_summary": "稳定版 2026.12.23（12-29 发布，209 commits/183 PR/69 贡献者）；预发 2026.12.24-beta.3（12-28）修共享 Gateway 会话串号与技能替换保留本地 Git 检出",
+    "fetched_at": "2026-12-30T04:35:00Z"
   },
   "53ai_openclaw": {
     "last_seen_summary": "最新仍为 11-23 行业软件与 FDE 长文、11-03 Super Agent 演进长文，无新增",
-    "fetched_at": "2026-12-29T08:00:00Z"
+    "fetched_at": "2026-12-30T04:35:00Z"
   },
   "stanford_hai_events": {
-    "last_seen_summary": "Marlowe 系列 2027 年 1-2 月排期、CNDS Symposium 2027（1-19）、AI+Education Summit 2027（2-11），无新增",
-    "fetched_at": "2026-12-29T08:00:00Z"
+    "last_seen_summary": "Marlowe 系列 2027 年 1-2 月排期（1-06 至 2-17）、CNDS Symposium 2027（1-19）、AI+Education Summit 2027（2-11），无新增",
+    "fetched_at": "2026-12-30T04:35:00Z"
   },
   "stanford_hai_news": {
-    "last_seen_summary": "新增 12-15 网络安全政策五问、12-17 聊天机器人用户受益调查、12-18 2027 年八大预测与年度最热文章，无更新",
-    "fetched_at": "2026-12-29T08:00:00Z"
+    "last_seen_summary": "最新为 12-18 专家 2027 年八大预测与年度最热文章、12-17 聊天机器人用户受益调查、12-15 网络安全政策五问，无新增",
+    "fetched_at": "2026-12-30T04:35:00Z"
   },
   "workbuddy_official": {
     "last_seen_summary": "最新仍为 5.9.3（10-27）迁移分类选择与100GB上限、Windows升级与sandbox修复；无更新版本",
