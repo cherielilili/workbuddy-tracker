@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>AI Agent 赛道日报 2026-12-30</title>
+<title>AI Agent 赛道日报 2026-12-31</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root {
@@ -95,23 +95,35 @@
   <header>
     <h1>AI Agent 赛道日报</h1>
     <div class="meta">
-      <span>2026-12-30</span>
+      <span>2026-12-31</span>
       <span class="count-major">重大信号 × 0</span>
-      <span class="count-minor">常规更新 × 0</span>
+      <span class="count-minor">常规更新 × 1</span>
     </div>
   </header>
 
   <section class="signals">
     <h2>Signals</h2>
-    
+    <div class="signal pill-minor"><span class="vendor">OpenClaw</span><span class="title">OpenClaw 稳定版 2026.12.25 发布</span><div class="summary">12-31 发布的稳定版，重点修复 Gateway 重启导致回答丢失、Codex 重复投递、沙箱覆盖主机保存等问题；收紧自动化编辑权限（仅所有者与管理员）、定时任务遵循所有者工具/App 限额、Twitch 与 IRC 不再泄露本地文件路径；Telegram 预览合并与 /bash 结果解释等体验改进；tag 列表同时出现 2026.12.24 稳定版。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div>
   </section>
 
   <main class="report">
-    <h1>AI Agent 赛道日报 2026-12-30</h1>
+    <h1>AI Agent 赛道日报 2026-12-31</h1>
 <h2>摘要</h2>
-<p>今日赛道无新动态。已监测的 WorkBuddy 官方 Changelog、Manus 官方博客、Coze Studio / QwenPaw / OpenClaw GitHub Releases、53AI 行业合集与 Stanford HAI 新闻及活动页，内容均与上次记录一致，未出现新版本、价格策略或官方公告变化。</p>
+<p>今日仅 OpenClaw 出现可读新动态：稳定版 2026.12.25 于 12-31 发布，内容集中在 Gateway 重启后的回答完整性、定时任务权限与配额、子 Agent 结果留存与 Telegram 消息预览合并，属可靠性、安全与运维加固，无功能级大更新。其余厂商当日无新增条目。</p>
 <h2>重大信号</h2>
-<p>无。</p>
+<ul>
+<li>今日无 major 级信号。OpenClaw 2026.12.25 为常规稳定版迭代，计入下方日报，不触发推送。</li>
+</ul>
+<h2>OpenClaw</h2>
+<ul>
+<li>稳定版 2026.12.25 于 12-31 12:40 发布，仓库 tag 列表同时新增 2026.12.24 稳定版（上次仅记录到 2026.12.24-beta.3）：https://github.com/openclaw/openclaw/releases</li>
+<li>可靠性：Gateway 在投递途中重启或 CLI 回复后的摘要失败时，已完成回答不再丢失；Codex 会等待进行中的摘要，不再重复投递中断前已保存的消息；沙箱变更不再覆盖更新后的主机保存，尝试删除目录的补丁保留此前文件。</li>
+<li>调度与权限：定时运行遵循所有者当前的工具与 App 限额（含由命令行模型启动的子 Agent）；电脑唤醒后可重试，周期性任务重启后不再重复触发 webhook；仅所有者与管理员可修改自动化，保存声明不再静默替换他人任务，所有者批准的 App 自动化使用其个人账号。</li>
+<li>会话与工具链：切换模型或摘要超时时，子 Agent 结果保留在会话内；Collectors 与分叉会话可在自动审核通过后于配对设备执行命令，仍需人工确认的命令保持拦截；浏览器 Talk 支持让 Agent 聚焦屏幕上某个会话；OpenRouter 视频模型可用参考图。</li>
+<li>渠道体验：Telegram 将进度与部分回复合并为单一预览，长消息切分不再破坏 emoji 与变音字符；WhatsApp 将转发文本与发送者正文区分；Twitch 与 IRC 不再在会话中输出本地文件路径（隐私加固）；MiniMax 搜索结果归属检索账号。</li>
+<li>运维与调试：/bash 保留完整结果并解释命令结束原因；前台 Gateway 配置非法时以退出码 78 退出，便于启动器区分配置错误与崩溃；openclaw wiki --agent 打开选中 Agent 的 vault。</li>
+<li>其他修复：恢复 Git 备份后新会话事件保持顺序；SQLite 元数据读取中断与 PostgreSQL schema 刷新可自恢复；长轮次在每次摘要前保存记忆笔记；/compact 不再等待清理即报失败；失败或超时的定时运行保留终止原因；worktree 清理在会话不可读时保留检出。</li>
+</ul>
   </main>
 
   <footer>
