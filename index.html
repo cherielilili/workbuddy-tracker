@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<title>AI Agent 赛道日报 2026-12-31</title>
+<title>AI Agent 赛道日报 2027-01-01</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root {
@@ -95,34 +95,31 @@
   <header>
     <h1>AI Agent 赛道日报</h1>
     <div class="meta">
-      <span>2026-12-31</span>
-      <span class="count-major">重大信号 × 0</span>
-      <span class="count-minor">常规更新 × 1</span>
+      <span>2027-01-01</span>
+      <span class="count-major">重大信号 × 1</span>
+      <span class="count-minor">常规更新 × 0</span>
     </div>
   </header>
 
   <section class="signals">
     <h2>Signals</h2>
-    <div class="signal pill-minor"><span class="vendor">OpenClaw</span><span class="title">OpenClaw 稳定版 2026.12.25 发布</span><div class="summary">12-31 发布的稳定版，重点修复 Gateway 重启导致回答丢失、Codex 重复投递、沙箱覆盖主机保存等问题；收紧自动化编辑权限（仅所有者与管理员）、定时任务遵循所有者工具/App 限额、Twitch 与 IRC 不再泄露本地文件路径；Telegram 预览合并与 /bash 结果解释等体验改进；tag 列表同时出现 2026.12.24 稳定版。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div>
+    <div class="signal pill-major"><span class="vendor">OpenClaw</span><span class="title">OpenClaw 2027.1.1-beta.1 发布，网关断网续跑与 iPhone 离线对话上线</span><div class="summary">1 月 1 日发布预发布版：配对 Mac/Linux 默认托管聊天会话、终端与网页引导支持无卡接入 OpenRouter 免费试跑、网关在模型请求期间断网可等待恢复并继续而不需重发、iPhone 支持离线阅读与新建会话并排队文本图片、归档会话支持全文检索、跨会话消息投递状态可见；同时引入 session.transcriptStorage v2 共享 fork 历史、GLM-5.2 上下文近百万 token、用量与预算预测、一次性任务保留待审等变更。</div><a class="src" href="https://github.com/openclaw/openclaw/releases">来源 →</a></div>
   </section>
 
   <main class="report">
-    <h1>AI Agent 赛道日报 2026-12-31</h1>
+    <h1>AI Agent 赛道日报 2027-01-01</h1>
 <h2>摘要</h2>
-<p>今日仅 OpenClaw 出现可读新动态：稳定版 2026.12.25 于 12-31 发布，内容集中在 Gateway 重启后的回答完整性、定时任务权限与配额、子 Agent 结果留存与 Telegram 消息预览合并，属可靠性、安全与运维加固，无功能级大更新。其余厂商当日无新增条目。</p>
+<p>今日仅 OpenClaw 出现实质更新：社区版跨年发布 2027.1.1-beta.1，围绕配对设备默认托管、断网续跑、端侧离线对话、跨会话消息可见性与会话转录存储 v2 等做了一轮密集变更。其余主流 Agent 厂商（腾讯 WorkBuddy、Manus、字节 Coze Studio、阿里 QwenPaw）与 Stanford HAI 均无新增动态。</p>
 <h2>重大信号</h2>
 <ul>
-<li>今日无 major 级信号。OpenClaw 2026.12.25 为常规稳定版迭代，计入下方日报，不触发推送。</li>
+<li><strong>[OpenClaw] 2027.1.1-beta.1 发布，网关容错与端侧离线能力显著增强</strong>：官方仓库于 1 月 1 日发布预发布版，核心变更为已配对 Mac/Linux 默认承载聊天会话（需托管命令的机器应关闭 nodeHost.workerRuns.enabled）、终端/网页引导支持无卡注册 OpenRouter 的免费起步路径、网关在模型请求期间断网可自动等待恢复并继续而不需重发消息；iPhone 端新增离线阅读、离线新建会话并排队文本/图片；已归档会话支持按消息正文检索；新增跨会话消息查看（发送到其他会话的文本与投递状态）。此外实验性开启 session.transcriptStorage v2 可让 fork 共享长会话历史而无需复制，登录后降级需提前备份。变更项还包括 gateway.tools.allow 需显式加入 sessions_create、CLI 拒绝空白参数、Bedrock 上的 GPT 模型遵循思考等级、Together 内置 GLM-5.2 上下文提升至 1,048,575 token、用量与预算预测、一次性定时任务保留待审等。来源：https://github.com/openclaw/openclaw/releases</li>
 </ul>
 <h2>OpenClaw</h2>
 <ul>
-<li>稳定版 2026.12.25 于 12-31 12:40 发布，仓库 tag 列表同时新增 2026.12.24 稳定版（上次仅记录到 2026.12.24-beta.3）：https://github.com/openclaw/openclaw/releases</li>
-<li>可靠性：Gateway 在投递途中重启或 CLI 回复后的摘要失败时，已完成回答不再丢失；Codex 会等待进行中的摘要，不再重复投递中断前已保存的消息；沙箱变更不再覆盖更新后的主机保存，尝试删除目录的补丁保留此前文件。</li>
-<li>调度与权限：定时运行遵循所有者当前的工具与 App 限额（含由命令行模型启动的子 Agent）；电脑唤醒后可重试，周期性任务重启后不再重复触发 webhook；仅所有者与管理员可修改自动化，保存声明不再静默替换他人任务，所有者批准的 App 自动化使用其个人账号。</li>
-<li>会话与工具链：切换模型或摘要超时时，子 Agent 结果保留在会话内；Collectors 与分叉会话可在自动审核通过后于配对设备执行命令，仍需人工确认的命令保持拦截；浏览器 Talk 支持让 Agent 聚焦屏幕上某个会话；OpenRouter 视频模型可用参考图。</li>
-<li>渠道体验：Telegram 将进度与部分回复合并为单一预览，长消息切分不再破坏 emoji 与变音字符；WhatsApp 将转发文本与发送者正文区分；Twitch 与 IRC 不再在会话中输出本地文件路径（隐私加固）；MiniMax 搜索结果归属检索账号。</li>
-<li>运维与调试：/bash 保留完整结果并解释命令结束原因；前台 Gateway 配置非法时以退出码 78 退出，便于启动器区分配置错误与崩溃；openclaw wiki --agent 打开选中 Agent 的 vault。</li>
-<li>其他修复：恢复 Git 备份后新会话事件保持顺序；SQLite 元数据读取中断与 PostgreSQL schema 刷新可自恢复；长轮次在每次摘要前保存记忆笔记；/compact 不再等待清理即报失败；失败或超时的定时运行保留终止原因；worktree 清理在会话不可读时保留检出。</li>
+<li>新版 2027.1.1-beta.1 发布（预发布，1 月 1 日）：配对设备默认托管聊天、OpenRouter 免卡免费起步、断网自动续跑、iPhone 离线对话与排队发送、归档会话全文检索、跨会话消息与投递状态可见。详见 https://github.com/openclaw/openclaw/releases</li>
+<li>升级注意事项：Gateway 直连客户端若需 sessions_create 必须在 gateway.tools.allow 中显式添加，sessions_spawn 与后者独立授权，子会话创建前的限制不会在后续被放宽；开启会话转录存储 v2 后，跨过 agent schema 50 的旧版本回退需依赖 v2 之前的备份。详见 https://github.com/openclaw/openclaw/releases</li>
+<li>模型侧适配：Amazon Bedrock 上的 OpenAI GPT 模型保留思考等级与跨工具调用的推理内容，Anthropic 托管传输别名保持所选等级，ACP 会在回退模型不支持时自动调整继承等级；Together 内置 GLM-5.2 条目上下文提升至 1,048,575 token。详见 https://github.com/openclaw/openclaw/releases</li>
+<li>自动化与用量治理：删除会话前可先审阅关联任务，归档会话可暂停临时任务并在恢复时选择是否续跑；可按当前速率预测用量限额耗尽时间，隔离式自动化在报告用量触及单次运行 token 预算后于下一个受支持的步骤停止；一次性任务完成后保留待审与恢复窗口。详见 https://github.com/openclaw/openclaw/releases</li>
 </ul>
   </main>
 
